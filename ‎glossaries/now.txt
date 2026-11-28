@@ -929,6 +929,7 @@ Mebu：芽
 Megumi：惠
 Meiki：明希
 Meiko：明子
+Meiri：美里
 Meio：明尾
 Mer：美人鱼
 Mezo：梅佐
@@ -1193,6 +1194,7 @@ Rekka：烈火
 Reiko：雷子
 Reina：玲奈
 Ren：莲
+Renji：莲二
 Renju：千手
 Renzu：莲组
 Renzo：莲藏
@@ -1422,6 +1424,9 @@ Shorin：小林
 Shōsen：胜战
 Shosen：胜战
 Shrikes：伯劳
+Shūhei：修兵
+Shuhei：修兵
+Shuuhei：修兵
 Shuichi：修一
 Shuji:修二
 Shun：瞬
@@ -1575,6 +1580,7 @@ Tetsuo：哲夫
 Tetsurou：哲郎
 Tetsuya：哲也
 Tiger：虎
+Toad：蟾蜍
 Tōchi：东池
 Tochi：东池
 Touchi：东池
