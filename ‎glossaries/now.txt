@@ -421,6 +421,7 @@ Hisae：久美
 Hisaie:久荣
 Hisako：久子
 Hisani：久仁
+Hisame：久雨
 Hisao：久雄
 Hisato：久人
 Hishaku：飞针
@@ -1684,7 +1685,6 @@ Usagi：兔
 Usami：宇佐美
 Usamo：宇佐茂
 Ushi：牛
-Usagi：兔
 Utatane：卯田祢
 Utau:歌
 Uzume：宇津
