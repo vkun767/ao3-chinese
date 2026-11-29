@@ -234,6 +234,7 @@ Emiyo：惠优
 Emon：右门
 Ena：惠那
 Encho：炎朝
+Enji：炎二
 Enjin：炎神
 Enshin：炎信
 Ensho：炎匠
@@ -292,6 +293,8 @@ Genta：玄太
 Gibbon：长臂猿
 Giichi：义一
 Gin：银
+Ginjirou：银次郎
+Ginjiro：银次郎
 Ginkaze：银风
 Gizu：吉兹
 Goda:乡田 
@@ -588,6 +591,7 @@ Kaen：火炎
 Kaendan：火炎弹
 Kaeru：蛙
 Kagane：加金
+Kagari：篝
 Kagayaki：辉
 Kagatsuchi：迦具土
 Kagemori：影守
@@ -731,6 +735,7 @@ Kikiro：菊郎
 Kikiyo：菊代
 Kiko：希子
 Kiku：菊
+Kikue：菊绘
 Kikuchi：菊池
 Kikunojin：菊之仁
 Kikyo：菊乃
@@ -816,6 +821,7 @@ Kouka：光华
 Koumaru：光丸
 Koumei：寇明
 Koumori：蝙蝠
+Kousa：久砂
 Koushi：弘士
 Kouyou：红叶
 Kowa：高亚
@@ -866,6 +872,8 @@ Kyou：京
 Kyougi：恭仪
 Kyounari:京成
 Kyouraku：京乐
+Kyū：九
+Kyuu：九
 Kyūsei：九星
 Leopard：豹
 Lion：狮
@@ -894,6 +902,7 @@ Mamochi：桃地
 Maou：麻黄
 Mari：真理
 Mariko：真理子
+Marishi：真里志
 Maru：丸
 Marumi：丸美
 Maruna：丸奈
@@ -918,6 +927,7 @@ Masaru：胜人
 Masashika：正鹿
 Masashi：正志
 Masato：正人
+masayo：雅代
 Masayoshi：正义
 Massashi：齐史
 Masuyo：真代
@@ -957,6 +967,7 @@ Minaka：美奈佳
 Minako：美奈子
 Minami：南美
 Minamino：美波野
+Mineta：岭田
 Minomino：美波野
 Minasu：美那须
 Minori：实里
@@ -1022,6 +1033,7 @@ Motoki：元木
 Motomine：本峰
 Mouse：耗
 Mozuku：水云
+Mubi：穆比
 Muneharu：宗晴
 Muruwa：室轮
 Mutsuhito：睦仁
@@ -1093,6 +1105,7 @@ Niwa：丹羽
 Noa：诺亚
 Noba：诺巴
 Nobara:诺原
+Nobi：野比
 Noboru：信则
 Nobu：信
 Nobuhito：信人
@@ -1182,6 +1195,7 @@ Raikido：雷斗
 Raikō：雷光
 Raikou：雷光
 Raito：雷人
+Raiu：雷雨
 Rama：罗摩
 Ran：兰花
 Ravana：罗波那
@@ -1349,7 +1363,7 @@ Shiba：志巴
 Shibata：柴田
 Shibiki：志木
 Shiemi：诗惠美
-Shigaki：志垣
+Shigaki：志贺
 Shigeru：志茂
 Shige：茂
 Shigeo：茂雄
@@ -1556,6 +1570,7 @@ Tarashi：樽志
 Tarumae：樽前
 Tatsu：龙
 Tatsue:立枝
+Tatsumaki：龙卷
 Tatsuo：拓夫
 Tatsura：拓良
 Tatsuya：拓也
@@ -1589,6 +1604,7 @@ Tobira：扉
 Tobitsuki：扉月
 Toboe：狼雨
 Togakushi：户隐
+Tohru：徹
 Toichi：卯一
 Tokage：蜥蜴
 Tokinojin：时野人
@@ -1691,6 +1707,7 @@ Usagi：兔
 Usami：宇佐美
 Usamo：宇佐茂
 Ushi：牛
+Utano：歌野
 Utatane：卯田祢
 Utau:歌
 Uzume：宇津
