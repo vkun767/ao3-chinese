@@ -923,7 +923,7 @@ Densaugeo：门牙赛大棒
 Bubble Head Charm：泡头咒
 Banishing Charm：驱逐咒
 Repelling Spell：驱避咒
-“Full Body-Bind Curse"：全身束缚咒
+"Full Body-Bind Curse"：全身束缚咒
 Full Body Bind Curse：全身束缚咒
 Petrificus Totalus：统统石化
 “Jelly-Legs Jinx”：软腿咒
@@ -934,7 +934,7 @@ Incarcerous：速速禁锢
 Langlock：锁舌封喉
 "Leg-Locking Spell"：锁腿咒
 Leg Locking Spell：锁腿咒
-"Leg-Locker Curse”：锁腿咒
+"Leg-Locker Curse"：锁腿咒
 Leg Locker Curse：锁腿咒
 Locomotor Mortis：腿立僵
 Dancing Feet Spell：舞步咒
@@ -1237,7 +1237,6 @@ Fairy Wing：仙子翅膀
 Morning Dew：晨露
 Lethe River Water：忘川河水
 Moonstone：月长石
-魔杖制作材料
 Ash：白蜡木
 Poplar：白杨木
 Cypress：柏木
@@ -1405,7 +1404,7 @@ Reverse Pass：倒传球
 Bludger Backbeat：反击游走球
 Starfish and Stick：海星倒挂
 Wronski Feint：朗斯基假动作
-“Parkin's Pincer"：帕金钳式战术
+"Parkin's Pincer"：帕金钳式战术
 Plumpton Pass：普伦顿回抄术
 Sloth Grip Roll：树懒抱树滚
 Double Eight Loop：双8形环飞
@@ -1514,7 +1513,7 @@ Vanishing Cabinet：消失柜
 Sorting Ceremony：分院仪式
 “Start-of-Term Feast”：开学宴会
 Start of Term Feast：开学宴会
-Hallowe'en Feast：万圣节晚宴
+"Hallowe'en Feast"：万圣节晚宴
 Christmas Feast：圣诞宴会
 Winged Horse Racing：飞马比赛
 Gobstones：高布石
@@ -1531,7 +1530,7 @@ Blood Ball：嗜血舞会
 Hobgoblins：淘气妖精
 Head Polo：头顶球
 Wizard's Chess：巫师棋
-“All-England Wizarding Duelling Competition”：全英巫师决斗大赛
+"All-England Wizarding Duelling Competition"：全英巫师决斗大赛
 All England Wizarding Duelling Competition：全英巫师决斗大赛
 Triwizard Tournament：三强争霸赛
 House Cup：学院杯
