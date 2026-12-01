@@ -1,5 +1,5 @@
 维护者：weikun767@163.com
-版本号：1.0.6
+版本号：1.0.7
 更新时间：2025-10-07
 
 词条
@@ -91,7 +91,7 @@ Lavender Brown=拉文德 布朗
 Lee Jordan=李 乔丹
 Ritchie Coote=里切 古特
 Romilda Vane=罗米达 万尼
-Rose Granger-Weasley=罗丝 格兰杰-韦斯莱
+Rose “Granger-Weasley”=罗丝 “格兰杰-韦斯莱”
 Natalie McDonald=纳塔丽 麦克唐纳
 Parvati Patil=帕瓦蒂 佩蒂尔
 Percy Weasley=珀西 韦斯莱
@@ -129,7 +129,7 @@ Cho Chang=秋 张
 Terry Boot=泰瑞 布特
 Ernie Macmillan=厄尼 麦克米兰
 Hannah Abbott=汉娜 艾博
-Justin Finch-Fletchley=贾斯廷 芬列里
+Justin “Finch-Fletchley”=贾斯廷 芬列里
 Stebbins：斯特宾斯
 Susan Bones=苏珊 博恩斯
 Teddy Lupin=泰迪 卢平
@@ -158,7 +158,7 @@ Venusia Crickerly=伟纽西娅 克里克力
 Archer Evermonde=阿彻 埃弗蒙德
 Lorcan McLaird=洛坎 迈克莱尔德
 Hector Fawley=赫克托 福利
-Leonard Spencer-Moon=伦纳德 斯潘塞-沐恩
+Leonard “Spencer-Moon”=伦纳德 斯潘塞-沐恩
 Wilhelmina Tuft=威尔米娜 塔夫特
 Ignatius Tuft=伊格内修斯 塔夫特
 Nobby Leach=诺比 里奇
@@ -259,7 +259,7 @@ Dennis Bishop=丹尼斯 毕肖普
 Deuter：多特
 Colonel Fubster：法布斯特上校
 Finnegan：斐尼甘
-Finch-Fletchley：芬列里
+“Finch-Fletchley”：芬列里
 Frank Bryce=弗兰克 布莱斯
 Gordon：戈登
 Chorley Herbert=赫伯特 乔莱
@@ -444,7 +444,7 @@ Gringott：古灵戈特
 Ragnok：拉格诺
 Griphook：拉环
 Ragnuk the First：莱格纳克一世
-Ragnok the Pigeon-Toed：内八字的拉格诺
+“Ragnok the Pigeon-Toed”：内八字的拉格诺
 Sanguini：血尼
 Fleur Delacour=芙蓉 德拉库尔
 Apolline Delacour=阿波琳 德拉库尔
@@ -462,7 +462,7 @@ Romanian Longhorn：罗马尼亚长角龙
 Peruvian Vipertooth：秘鲁毒牙龙
 Nobwegian Ridgeback：挪威脊背龙
 Common Welsh Green：普通威尔士绿龙
-Swedish Short-Snout：瑞典短鼻龙
+“Swedish Short-Snout”：瑞典短鼻龙
 Ukrainian Ironbelly：乌克兰铁肚皮
 Hungarian Horntail：匈牙利树蜂
 Liondragon：狮龙
@@ -524,8 +524,9 @@ Diricawl：球遁鸟
 Manticore：人头狮身蝎尾兽
 Mackled Malaclaw：软爪陆虾
 Runespoor：如尼纹蛇
-Re'Em：瑞埃姆牛
-Three-Headed Dogs：三头犬
+"Re'Em"：瑞埃姆牛
+Three Headed Dogs：三头犬
+“Three-Headed Dogs”：三头犬
 Snallygaster：山暴龙
 Glumbumble：伤心虫
 Sphinx：斯芬克斯
@@ -541,7 +542,8 @@ Hodag：蛙头龙
 Quintaped：五足怪
 Hairy MacBoon：毛麦克布恩
 Shrake：希拉克鱼
-Blood-Sucking Bugbear：吸血怪
+“Blood-Sucking Bugbear”：吸血怪
+Blood Sucking Bugbear：吸血怪
 Fairy：仙子
 Leprechaun：小矮妖
 Clauricorn：克劳瑞柯恩
@@ -599,9 +601,8 @@ Heptomology：七字学
 //不区分大小写
 Diagon Alley：对角巷
 Death Eaters：​食死徒
-St. Mungo's：圣芒戈
+"St. Mungo's"：圣芒戈
 Order of the Phoenix：凤凰社
-Kitchen：厨房
 Boathouse：船屋
 Dungeon Five：第五地下教室
 Hufflepuff Basement：赫奇帕奇地下室
@@ -619,7 +620,7 @@ Hospital Wing：校医院
 Invisibility Section：隐形书区
 Charms：魔咒
 Trophy Room：奖品陈列室
-Prefects' Bathroom：级长盥洗室
+"Prefects' Bathroom"：级长盥洗室
 Room of Requirement：有求必应屋
 Tower：塔楼
 The Owlery：猫头鹰棚屋
@@ -632,15 +633,15 @@ Forbidden Forest：禁林
 Dervish and Banges：德维斯-班斯店
 Honeydukes Sweetshop：蜂蜜公爵糖果店
 Gladrags Wizardwear：风雅牌巫师服装店
-Scrivenshaft's Quill Shop：文人居羽毛笔专卖店
-Madam Puddifoot's Tea Shop：帕笛芙夫人茶馆
+"Scrivenshaft's Quill Shop"：文人居羽毛笔专卖店
+"Madam Puddifoot's Tea Shop"：帕笛芙夫人茶馆
 Three Broomsticks：三把扫帚酒吧
-Hog's Head：猪头酒吧
-Zonko's Joke Shop：佐科笑话店
+"Hog's Head"：猪头酒吧
+"Zonko's Joke Shop"：佐科笑话店
 Hogsmeade：霍格莫德
 Ollivanders：奥利凡德
 Gambol and Japes Wizarding Joke Shop：蹦跳嬉闹魔法笑话商店
-Florean Fortescue's Ice Cream Parlour：福洛林·福斯科冰淇淋店
+"Florean Fortescue's Ice Cream Parlour"：福洛林·福斯科冰淇淋店
 Scribbulus Writing Implements：疾书文具用品店
 Junk Shop：旧货铺
 Terror Tours：恐怖之旅巫师旅行社
@@ -649,8 +650,8 @@ Flourish and Blotts：丽痕书店
 Twilfitt and Tattings：脱凡成衣店
 Wiseacre：维泽埃克
 Leaky Cauldron：破釜酒吧
-Weasleys' Wizard Wheezes：韦斯莱魔法把戏坊
-Daily Prophet's Main Office：《预言家日报》总办事处
+"Weasleys' Wizard Wheezes"：韦斯莱魔法把戏坊
+"Daily Prophet's Main Office"：《预言家日报》总办事处
 Floo：飞路
 Gringotts：古灵阁
 Obscurus：默默然
@@ -670,19 +671,20 @@ Time Room：时间厅
 Hall of Prophecy：预言厅
 Courtrooms：审判室
 Reception and Artefact Accidents：器物事故科
-Creature-Induced Injuries：生物伤害科
+"Creature-Induced Injuries"：生物伤害科
+Creature Induced Injuries：生物伤害科
 Magical Bugs and Diseases：奇异病菌感染科
 Potions and Plant Poisoning：药剂和植物中毒科
 Spell Damage：魔咒伤害科
 Beauxbatons：布斯巴顿
 Durmstrang Institute=德姆斯特朗 专科学校
-卡斯特罗布舍魔法学校　Castelobruxo
-科多斯多瑞兹魔法学校　Koldovstoretz
-魔法所　Mahoutokoro
-瓦加度　Uagadou
-伊尔弗莫尼魔法学校　Ilvermorny School of Witchcraft and Wizardry
+Castelobruxo：卡斯特罗布舍魔法学校　
+Koldovstoretz：科多斯多瑞兹魔法学校
+Mahoutokoro：魔法所
+Uagadou：瓦加度
+Ilvermorny School of Witchcraft and Wizardry：伊尔弗莫尼魔法学校
 Gaunt Shack：冈特老宅
-Godric's Hollow：戈德里克山谷
+“Godric's Hollow”：戈德里克山谷
 Grimmauld Place：格里莫广场
 The Burrow：陋居
 Azkaban：阿兹卡班
@@ -705,10 +707,10 @@ Dijon：第戎
 The Hanged Man：吊死鬼酒馆
 Dorset：多塞特郡
 Grunnings：格朗宁公司
-King's Cross Railway Station：国王十字车站
+“King's Cross Railway Station”：国王十字车站
 Blackpool Pier：黑湖码头
 Isle of Wight：怀特岛
-Hut-on-the-Rock：礁石上的小屋
+"Hut-on-the-Rock"：礁石上的小屋
 Cornwall：康沃尔郡
 Cokeworth：科克沃斯
 Clapham：克拉彭区
@@ -725,7 +727,7 @@ Privet Drive：女贞路
 London Paddington Station：帕丁顿车站
 Surrey：萨里郡
 Somerset：萨默塞特郡
-St Brutus's Secure Centre for Incurably Criminal Boys：圣布鲁斯安全中心少年犯学校
+“St Brutus's Secure Centre for Incurably Criminal Boys”：圣布鲁斯安全中心少年犯学校
 Stonewall High：石墙中学
 Smeltings Academy：斯梅廷中学
 Stinchcombe：斯廷奇库姆
@@ -736,14 +738,14 @@ Wiltshire：威尔特郡
 Vauxhall Road：沃克斯霍尔路
 Woodcroft：伍德克夫特
 WeiKun：韦坤
-Wool's Orphanage：伍氏孤儿院
+“Wool's Orphanage”：伍氏孤儿院
 Little Hangleton：小汉格顿
 Little Hangleton Graveyard：小汉格顿教堂墓地
 Little Whinging：小惠金区
 Little Norton：小诺顿区
 Ilfracombe：伊尔福勒科姆
 Yorkshire：约克郡
-Spinner's End：蜘蛛尾巷
+“Spinner's End”：蜘蛛尾巷
 Wisteria Walk：紫藤路
 Dissendium：左右分离
 Minister for Magic：魔法部部长
@@ -758,7 +760,8 @@ Wizengamot：威森加摩
 Ghoul Task Force：食尸鬼别动队
 Werewolf：狼人
 Goblin：妖精
-House-Elf：家养小精灵
+"House-Elf"：家养小精灵
+House Elf：家养小精灵
 Floo Network Authority：飞路网管理局
 Broom Regulatory Control：飞天扫帚管理控制局
 Portkey：门钥匙
@@ -776,13 +779,14 @@ Caretaker：管理员
 Librarian：图书管理员
 Supreme Mugwump：国际巫师联合会会长
 Chief Warlock of the Wizengamot：威森加摩首席魔法师
-Curse-Breaker：解咒员
+"Curse-Breaker"：解咒员
 Vampire Hunter：吸血鬼猎手
 Dragon Keeper：驯龙者
 Healer：治疗师
 Wandmaker：魔杖制作人
 Naming Seer：取名先知
-Broom-maker：扫帚匠
+"Broom-maker"：扫帚匠
+Broom maker：扫帚匠
 Magizoologist：神奇动物学家
 Animagus：阿尼马格斯
 Occlumens：大脑封闭者
@@ -791,8 +795,8 @@ Seer：先知
 Inner Eye：视域
 Squib：哑炮
 Metamorphmagus：易容马格斯
-Gamp's Law of Elemental：甘普基本变形法则
-Golpalott's Third Law：戈巴洛特第三定律
+"Gamp's Law of Elemental"：甘普基本变形法则
+"Golpalott's Third Law"：戈巴洛特第三定律
 Anapneo：安咳消
 Patented Daydream Charms：白日梦咒
 Muffliato Charm=闭耳塞听 咒
@@ -804,10 +808,12 @@ Revulsion Jinx：力松劲泄咒
 Relashio：力松劲泄
 Scouring Charm：清理一新咒
 Scourgify：清理一新
-Anti-Alohomora：反阿拉霍洞开
-Arrow-Shooting Spell：放箭咒
+"Anti-Alohomora"：反阿拉霍洞开
+"Arrow-Shooting Spell"：放箭咒
+Arrow Shooting Spell：放箭咒
 Enlargement Charm：放大咒
-Bird-Conjuring Charm：飞鸟咒
+"Bird-Conjuring Charm"：飞鸟咒
+Bird Conjuring Charm：飞鸟咒
 Avis：飞鸟群群
 Reviving Spell：快快复苏咒
 Rennervate：快快复苏
@@ -833,16 +839,18 @@ Quietening Charm：悄声细语咒
 Quietus：悄声细语
 Severing Charm：切割咒
 Diffindo：四分五裂
-Water-Making Spell：清水咒
+"Water-Making Spell"：清水咒
+Water Making Spell：清水咒
 Aguamenti：清水如泉
 Homenum Revelio：人形显身
 Priori Incantatem：闪回咒
 Prior Incantato：闪回咒
 Stretching Jinx：伸长咒
 Growth Charm：生长咒
-Hair-Thickening Charm：生发咒
+"Hair-Thickening Charm"：生发咒
+Hair Thickening Charm：生发咒
 Erecto：竖立成形
-Scarpin's Revela Spell：斯卡平现形咒
+“Scarpin's Revela Spell”：斯卡平现形咒
 Piertotum Locomotor：石墩出动
 Impervius Charm：水火不侵咒
 Impervius：水火不侵
@@ -869,15 +877,18 @@ Permanent Sticking Charm：永久粘贴咒
 Concealment Charms：隐藏咒
 Hardening Charm：硬化咒
 Duro：幻形石板
-Wand-Lighting Charm：魔杖发光咒
+“Wand-Lighting Charm”：魔杖发光咒
+Wand Lighting Charm：魔杖发光咒
 Lumos：荧光闪烁
-Wand-Extinguishing Charm：魔杖熄灭咒
+“Wand-Extinguishing Charm”：魔杖熄灭咒
+Wand Extinguishing Charm：魔杖熄灭咒
 Nox：魔杖熄灭
 Descendo：应声落地
 Episkey：愈合如初
 Metelojinx Recanto：云咒撤回
 Specialis Revelio：原形立现
-Snowflake-Creating Spell：造雪咒
+“Snowflake-Creating Spell”：造雪咒
+Snowflake Creating Spell：造雪咒
 Switching Spell：转换咒
 Summoning Charm：飞来咒
 Accio：飞来
@@ -886,7 +897,8 @@ Confringo：爆炸
 Trip Jinx：绊腿咒
 Freezing Charm：冰冻咒
 Immobulus：冰冻
-Bat-Bogey Hex：蝙蝠精咒
+“Bat-Bogey Hex”：蝙蝠精咒
+Bat Bogey Hex：蝙蝠精咒
 Protean Charm：变化咒
 Levicorpus：倒挂金钟
 Deprimo：房塌地陷
@@ -903,27 +915,34 @@ Disarming Charm：缴械咒
 Expelliarmus：除你武器
 Liberacorpus：金钟落地
 Flagrante Curse：烈火咒
-Fire-Making Spell：烈火咒
+“Fire-Making Spell”：烈火咒
 Fire-Making Charm：烈火咒
 Incendio：火焰熊熊
 Densaugeo：门牙赛大棒
-Bubble-Head Charm：泡头咒
+“Bubble-Head Charm”：泡头咒
+Bubble Head Charm：泡头咒
 Banishing Charm：驱逐咒
 Repelling Spell：驱避咒
-Full Body-Bind Curse：全身束缚咒
+“Full Body-Bind Curse"：全身束缚咒
+Full Body Bind Curse：全身束缚咒
 Petrificus Totalus：统统石化
-Jelly-Legs Jinx：软腿咒
+“Jelly-Legs Jinx”：软腿咒
+Jelly Legs Jinx：软腿咒
 Legilimency Spell：摄神取念咒
 Legilimens：摄神取念
 Incarcerous：速速禁锢
 Langlock：锁舌封喉
-Leg-Locking Spell：锁腿咒
-Leg-Locker Curse：锁腿咒
+"Leg-Locking Spell"：锁腿咒
+Leg Locking Spell：锁腿咒
+"Leg-Locker Curse”：锁腿咒
+Leg Locker Curse：锁腿咒
 Locomotor Mortis：腿立僵
 Dancing Feet Spell：舞步咒
 Tarantallegra：塔朗泰拉舞
-Entrail-Expelling Curse：掏肠咒
-Slug-Vomiting Charm：吐鼻涕虫咒
+"Entrail-Expelling Curse"：掏肠咒
+Entrail Expelling Curse：掏肠咒
+"Slug-Vomiting Charm"：吐鼻涕虫咒
+Slug Vomiting Charm：吐鼻涕虫咒
 Waddiwasi：瓦迪瓦西
 Oppugno Jinx：万弹齐发咒
 Oppugno：万弹齐发
@@ -937,13 +956,14 @@ Obliviate：一忘皆空
 Locomotion Charm：移动咒
 Locomotor：移动
 Stinging Jinx：蜇人咒
-Ear-shrivelling Curse：皱耳咒
+"Ear-shrivelling Curse"：皱耳咒
+Ear shrivelling Curse：皱耳咒
 Curse：诅咒
 Fidelius Charm：赤胆忠心咒
-Anti-Intruder Jinx：反侵入咒
+"Anti-Intruder Jinx"：反侵入咒
 Defensive Spell：防御咒
-Anti-Cheating Charms：防作弊咒
-Anti-Cheating Spell：防作弊咒
+"Anti-Cheating Charms"：防作弊咒
+"Anti-Cheating Spell"：防作弊咒
 Mobilicorpus：僵尸飘行
 Disillusionment Charm：幻身咒
 Bedazzling Hex：幻身咒
@@ -951,10 +971,12 @@ Cushioning Charm：减震咒
 Imperturbable Charm：抗扰咒
 Locking Spell：锁定咒
 Colloportus：快快禁锢
-Muggle-Repelling Charm：麻瓜驱逐咒
+“Muggle-Repelling Charm”：麻瓜驱逐咒
+Muggle Repelling Charm：麻瓜驱逐咒
 Repello Muggletum：麻瓜屏蔽
 Salvio Hexia：平安镇守
-Counter-Charm：破解咒
+“Counter-Charm”：破解咒
+Counter Charm：破解咒
 Stealth Sensoring Spell：窃贼感应咒
 Shield Charm：铁甲咒
 Protego）：盔甲护身
@@ -969,8 +991,8 @@ Impedimenta：障碍重重
 Boggart：博格特
 Riddikulus：滑稽滑稽
 Occlumency：大脑封闭术
-Anti-Apparition Charm：反幻影显形咒
-Anti-Disapparition Jinx：反幻影移形咒
+“Anti-Apparition Charm”：反幻影显形咒
+“Anti-Disapparition Jinx”：反幻影移形咒
 Patronus Charm：守护神咒
 Expecto Patronum：呼神护卫
 Patronus：守护神
@@ -995,7 +1017,8 @@ Reveal your secret!：显示出你的秘密
 Unplottability：不可标绘
 Hippogriff：鹰头马身有翼兽
 Mooncalf：月痴兽
-Blast-Ended Skrewt：炸尾螺
+“Blast-Ended Skrewt”：炸尾螺
+Blast Ended Skrewt：炸尾螺
 Horned Serpent：长角水蛇
 Dugbog：沼泽挖子
 Whomping Willow：打人柳
@@ -1004,17 +1027,19 @@ Fanged Geranium：毒牙天竺葵
 Snargaluff：疙瘩藤
 Screechsnap：叫咬藤
 Mimbulus Mimbletonia：米布米宝
-Devil's Snare：魔鬼网
+“Devil's Snare”：魔鬼网
 Puffapod：泡泡豆荚
 Bouncing Bulb：跳跳球茎
 Mirror of Erised：厄里斯魔镜
 Sorting Hat：分院帽
-Marauder's Map：活点地图
-Philosopher's Stone：魔法石
+“Marauder's Map”：活点地图
+“Philosopher's Stone”：魔法石
 Pensieve：冥想盆
-Time-Turner：时间转换器
+“Time-Turner”：时间转换器
+Time Turner：时间转换器
 Deluminator：熄灯器
-Put-Outer：熄灯器
+“Put-Outer”：熄灯器
+Put Outer：熄灯器
 Vanishing Cabinet：消失柜
 Shield Hats：防咒帽
 Shield Cloaks：防咒斗篷
@@ -1023,16 +1048,20 @@ Peruvian Instant Darkness Powder：秘鲁隐身烟雾弹
 Decoy Detonator：诱饵炸弹
 Love Potions：爱情魔药
 Patented Daydream Charms：白日梦咒
-Ten-Second Pimple Vanisher：十秒消除脓包特效灵
-U-No-Poo：便秘仁
+“Ten-Second Pimple Vanisher”：十秒消除脓包特效灵
+Ten Second Pimple Vanisher：十秒消除脓包特效灵
+“U-No-Poo”：便秘仁
 Portable Swamp：便携式沼泽
 Punching Telescope：打拳望远镜
-Ton-Tongue Toffee：肥舌太妃糖
-Smart-Answer Quill：机智抢答羽毛笔
+“Ton-Tongue Toffee”：肥舌太妃糖
+Ton Tongue Toffee：肥舌太妃糖
+“Smart-Answer Quill”：机智抢答羽毛笔
+Smart Answer Quill：机智抢答羽毛笔
 Canary Creams：金丝雀饼干
 Reusable Hangman：可反复使用的刽子手
 Edible Dark Marks：可食用黑魔标记
-Spell-Checking Quills：拼写检查羽毛笔
+“Spell-Checking Quills”：拼写检查羽毛笔
+Spell Checking Quills：拼写检查羽毛笔
 Bruise Remover：青肿消除剂
 Extendable Ears：伸缩耳
 Headless Hats：无头帽
@@ -1041,19 +1070,24 @@ Fever Fudge：发烧糖
 Fainting Fancies：昏迷花糖
 Puking Pastilles：吐吐糖
 Blood Blisterpod：血崩豆
-Weasleys' Wildfire Whiz-Bangs：韦斯莱“嗖嗖—嘭”烟火
+“Weasleys' Wildfire Whiz-Bangs”：韦斯莱“嗖嗖—嘭”烟火
 Anti-Cheating Quills：防作弊羽毛笔
-Quick-Quotes Quill：速记羽毛笔
+"Quick-Quotes Quill"：速记羽毛笔
+Quick Quotes Quill：速记羽毛笔
 Auto-Answer Quills：自动答题羽毛笔
-Self-Correcting Ink：自动纠错墨水
-Dragon-Hide Gloves：龙皮防护手套
-Spello-Tape：魔法胶带
+"Self-Correcting Ink"：自动纠错墨水
+Self Correcting Ink：自动纠错墨水
+"Dragon-Hide Gloves"：龙皮防护手套
+Dragon Hide Gloves：龙皮防护手套
+"Spello-Tape"：魔法胶带
+Spello Tape：魔法胶带
 Tarot Cards：塔罗牌
 Moon Chart：月亮图表
 Detachable Cribbing Cuff：小抄活页袖
 Revealer：显形橡皮
 Star Chart：星象图
-Self-Stirring Cauldron：自动搅拌坩埚
+“Self-Stirring Cauldron”：自动搅拌坩埚
+Self Stirring Cauldron：自动搅拌坩埚
 Probity Probe：诚实探测器
 Sneakoscope：窥镜
 Secrecy Sensor：探密器
@@ -1069,20 +1103,21 @@ Bulbadox Powder：大泡粉
 Chair with the Chains：带铁链的椅子
 Opal Necklace：蛋白石项链
 Clankers：叮当片
-Anti-Burglar Buzzer：防盗蜂音器
+“Anti-Burglar Buzzer”：防盗蜂音器
 Spectrespecs：防妖眼镜
 Whizzing Worms：呼啸蠕虫
 Gubraithian Fire：古卜莱仙火
 Collectible Figures of Famous Players：供收藏的著名队员塑像
 Hand of Glory：光荣之手
 Dark Mark：黑魔标记
-Hermione Granger's Beaded Handbag：赫敏的串珠小包
+“Hermione Granger's Beaded Handbag”：赫敏的串珠小包
 Howler：吼叫信
 Amulet：护身符
 Moving Photograph：活动照片
 Model of a Firebolt：火弩箭模型
 Goblet of Fire：火焰杯
-Screaming Yo-yo：尖叫悠悠球
+“Screaming Yo-yo”：尖叫悠悠球
+Screaming Yoyo：尖叫悠悠球
 Remembrall：记忆球
 Prefect Badge：级长勋章
 Golden Egg：金蛋
@@ -1090,19 +1125,20 @@ Golden Balloons：金色气球
 Enchanted Balloons：金色气球
 Registry of Proscribed Charmable Objects：禁用魔法用品登记簿
 Troll Tapestry：巨怪挂毯
-Ever-Bashing Boomerang：连击回飞镖
+“Ever-Bashing Boomerang”：连击回飞镖
+Ever Bashing Boomerang：连击回飞镖
 Billywig Propeller：灵光推进器
 Clock at The Burrow Kitchen：陋居厨房的挂钟
 Muggle Guard：麻瓜警戒器
 Luminous Rosette：玫瑰形徽章
 Order of Merlin：梅林爵士团勋章
-Perkins's Tent：珀金斯的魔法帐篷
+“Perkins's Tent”：珀金斯的魔法帐篷
 Magic Lantern：魔法灯笼
 Enchanted Razor：魔术剃须刀
 Magical Trunk：魔法箱子
 Magical Eye：魔眼
 Wand Weighing Instrument：魔杖测量器
-Muriel's Tiara：穆丽尔姨婆的头冠
+"Muriel's Tiara"：穆丽尔姨婆的头冠
 Floating Candles：飘浮的蜡烛
 Omnioculars：全景望远镜
 Wrackspurt Siphons：骚扰虻虹吸管
@@ -1110,12 +1146,13 @@ Garrotting Gas：锁喉毒气
 Enchanted Window：施了魔法的窗户
 Enchanted Snow：施了魔法的雪
 Shrinking Key：缩身钥匙
-Two-way Mirror：双向镜
+“Two-way Mirror”：双向镜
+Two way Mirror：双向镜
 Silver Shield：银盾
 Prophecy Record：预言球
 Crystal Bell Jar：钟形水晶玻璃罩
 A Roughly Cut Wooden Flute：做工粗糙的笛子
-Advanced Potion-Making of Half-Blood Prince：混血王子的魔药学教材
+“Advanced Potion-Making of Half-Blood Prince”：混血王子的魔药学教材
 Alihotsy：阿里奥特
 Infusion of Wormwood：艾草浸液
 Bubotuber Pus：巴波块茎脓水
@@ -1151,11 +1188,11 @@ Monkshood：舟形乌头
 Wolfsbane：狼毒乌头
 Valerian：缬草
 Flitterbloom：蟹爪兰
-Niffler's Fancy：嗅幻草
+"Niffler's Fancy"：嗅幻草
 Lavender：薰衣草
 Nettle：荨麻
 Poppy Head：罂粟果
-Lady's Mantle：羽衣草
+"Lady's Mantle"：羽衣草
 Aspidistra Elatior Blume：蜘蛛抱蛋
 Cabbage：甘蓝
 Acromantula Venom：八眼巨蛛毒汁
@@ -1174,7 +1211,7 @@ Bezoar：粪石
 Honey：蜂蜜
 Flobberworm：弗洛伯毛虫
 Porcupine：豪猪
-Puffer-fish：河豚
+"Puffer-fish"：河豚
 Black Beetle：黑色甲虫
 Wiggentree：护法树
 Ashwinder：火灰蛇
@@ -1258,9 +1295,10 @@ Horned Serpent Horn：长角水蛇角
 Love Potions：爱情魔药
 Love Potion Antidote：爱情魔药解药
 Sleeping Draught：安眠剂
-Baruffio's Brain Elixir：巴费醒脑剂
+"Baruffio's Brain Elixir"：巴费醒脑剂
 Essence of Dittany：白鲜香精
-Blood-Replenishing Potion：补血药
+“Blood-Replenishing Potion”：补血药
+Blood Replenishing Potion：补血药
 Elixir of Life：长生不老药
 Everlasting Elixirs：永恒药剂
 Regeneration Potion：重生药剂
@@ -1291,11 +1329,15 @@ Antidote to Common Poisons：普通解药
 Bruise Removal Paste：青肿消除剂
 Wideye Potion：清醒剂
 Awakening Potion：清醒剂
-Wound-Cleaning Potion：伤口清洗剂
-Hair-Raising Potion：生发魔药
-Skele-Gro：生骨灵
-Ten-Second Pimple Vanisher：十秒消除脓疱特效灵
-Sleekeazy's Hair Potion：速顺滑发剂
+“Wound-Cleaning Potion”：伤口清洗剂
+“Hair-Raising Potion”：生发魔药
+“Skele-Gro”：生骨灵
+“Ten-Second Pimple Vanisher”：十秒消除脓疱特效灵
+Wound Cleaning Potion：伤口清洗剂
+Hair Raising Potion：生发魔药
+Skele Gro：生骨灵
+Ten Second Pimple Vanisher：十秒消除脓疱特效灵
+"Sleekeazy's Hair Potion"：速顺滑发剂
 Shrinking Solution：缩身药水
 Garrotting Gas：锁喉毒气
 Pepperup Potion：提神剂
@@ -1307,15 +1349,16 @@ Everklena：永洁灵
 Rudimentary Body Potion：原生体药剂
 Ageing Potion：增龄剂
 Strengthening Solution：增强剂
-Wit-Sharpening Potion：增智剂
+“Wit-Sharpening Potion”：增智剂
+Wit Sharpening Potion：增智剂
 Hate Potion：憎恨魔药
 Wiggenweld Potion：振奋药剂
 Calming Draught：镇定剂
 Cure for Boils：治疗疥疮的药水
 Swelling Solution：肿胀药水
-Golpalott's Third Law：戈巴洛特第三定律
-Ordinary Wizarding Level（O.W.L.）：普通巫师等级考试
-Nastily Exhausting Wizarding Test（N.E.W.T.）：终极巫师考试
+"Golpalott's Third Law"：戈巴洛特第三定律
+"Ordinary Wizarding Level"：普通巫师等级考试
+"Nastily Exhausting Wizarding Test"：终极巫师考试
 Slug Club：鼻涕虫俱乐部
 Potterwatch：波特瞭望站
 Most Extraordinary Society of Potioneers：非凡药剂师协会
@@ -1326,9 +1369,9 @@ SPEW：家养小精灵权益促进会
 Order of Merlin：梅林爵士团
 Council of Magic：魔法议会
 Charms Club：魔咒俱乐部
-Salem Witches' Institute：塞勒姆女巫协会
+"Salem Witches' Institute"：塞勒姆女巫协会
 Werewolf Army：狼人军队
-Wizards' Council：巫师议会
+"Wizards' Council"：巫师议会
 Quaffle：鬼飞球
 Bludger：游走球
 Golden Snitch：金色飞贼
@@ -1353,7 +1396,8 @@ Bumphing：击出球场
 Cobbing：肘击
 Flacking：环后击球
 Haversacking：握球入环
-Quaffle-pocking：破坏鬼飞球
+"Quaffle-pocking"：破坏鬼飞球
+Quaffle pocking：破坏鬼飞球
 Snitchnip：触摸飞贼
 Stooging：夹杀
 Porskoff Ploy：波科夫诱敌术
@@ -1361,7 +1405,7 @@ Reverse Pass：倒传球
 Bludger Backbeat：反击游走球
 Starfish and Stick：海星倒挂
 Wronski Feint：朗斯基假动作
-Parkin's Pincer：帕金钳式战术
+“Parkin's Pincer"：帕金钳式战术
 Plumpton Pass：普伦顿回抄术
 Sloth Grip Roll：树懒抱树滚
 Double Eight Loop：双8形环飞
@@ -1386,19 +1430,19 @@ Quidditch World Cup：魁地奇世界杯
 Quidditch Through the Ages：《魁地奇溯源》
 Quidditch Teams of Britain and Ireland：《英国和爱尔兰的魁地奇球队》
 Official Guide to the Quidditch World Cup：《魁地奇世界杯官方指南》
-Handbook of Do-It-Yourself Broomcare：《飞天扫帚护理手册》
+“Handbook of Do-It-Yourself Broomcare”：《飞天扫帚护理手册》
 Which Broomstick：《飞天扫帚大全》
 International Statute of Wizarding Secrecy：《国际巫师联合会保密法》
 Decree for the Reasonable Restriction of Underage Sorcery：《对未成年巫师加以合理约束法》
 International Ban on Dueling：《国际禁止决斗法》
 Leprechaun gold：小矮妖金币
-Niffler's fancy：嗅幻草
+“Niffler's fancy”：嗅幻草
 Sugar Quills：棒糖羽毛笔
 Exploding Bonbons：爆炸夹心软糖
-Bertie Bott's Every Flavour Beans：比比多味豆
+“Bertie Bott's Every Flavour Beans”：比比多味豆
 Crystallised Pineapple：菠萝蜜饯
 Peppermint Toad：薄荷蟾蜍糖
-Drooble's Best Blowing Gum：吹宝超级泡泡糖
+“Drooble's Best Blowing Gum”：吹宝超级泡泡糖
 Pink Coconut Ice：粉色椰子冰糕
 Liquorice Wands：甘草魔杖
 Cauldron Cakes：坩埚蛋糕
@@ -1417,7 +1461,8 @@ Peppermint Humbugs：薄荷硬糖
 Mint Humbugs：薄荷硬糖
 Hiccough Sweet：打嗝糖
 Nut Brittle：果仁脆糖
-Wine-gums：酒胶糖
+“Wine-gums”：酒胶糖
+Wine gums：酒胶糖
 Chocolate Liqueur：酒心巧克力
 Dragon Milk Cheese：龙奶奶酪
 Ginger Newts：生姜蝾螈饼干
@@ -1428,10 +1473,11 @@ Stoat Sandwich：白鼬三明治
 Beef Casserole：牛排大杂烩
 Treacle Fudge：乳脂软糖
 Rock Cake：岩皮饼
-Single-malt Whiskey：纯麦芽威士忌
+“Single-malt Whiskey”：纯麦芽威士忌
+Single malt Whiskey：纯麦芽威士忌
 Eggnog：蛋酒
 Mead：蜂蜜酒
-Gamp's Old Gregarious：甘普陈年交际酒
+“Gamp's Old Gregarious”：甘普陈年交际酒
 Gurdyroot Infusion：戈迪根茶
 Butterbeer：黄油啤酒
 Firewhisky：火焰威士忌
@@ -1443,7 +1489,8 @@ Hot Chocolate：热巧克力
 Pomegranate Juice：石榴汁
 Gillywater：峡谷水
 Champagne：香槟
-Elf-made Wine：小精灵酿的酒
+“Elf-made Wine”：小精灵酿的酒
+Elf made Wine：小精灵酿的酒
 Sherry：雪利酒
 Sherbet Lemon：柠檬雪宝
 Mars Bar：火星棒
@@ -1465,7 +1512,8 @@ Mine Cart：古灵阁小推车
 Portkeys：门钥匙
 Vanishing Cabinet：消失柜
 Sorting Ceremony：分院仪式
-Start-of-Term Feast：开学宴会
+“Start-of-Term Feast”：开学宴会
+Start of Term Feast：开学宴会
 Hallowe'en Feast：万圣节晚宴
 Christmas Feast：圣诞宴会
 Winged Horse Racing：飞马比赛
@@ -1473,21 +1521,24 @@ Gobstones：高布石
 Weird Sisters：古怪姐妹乐队
 Hangman：刽子手游戏
 Duelling Club：决斗俱乐部
-Horseback Head-Juggling：马背头戏
+“Horseback Head-Juggling”：马背头戏
+Horseback Head Juggling：马背头戏
 Exploding Snap：噼啪爆炸牌
 Backgammon：十五子棋
-Ten-pin Bowling：十柱滚木球戏
+“Ten-pin Bowling”：十柱滚木球戏
+Ten pin Bowling：十柱滚木球戏
 Blood Ball：嗜血舞会
 Hobgoblins：淘气妖精
 Head Polo：头顶球
 Wizard's Chess：巫师棋
-All-England Wizarding Duelling Competition：全英巫师决斗大赛
+“All-England Wizarding Duelling Competition”：全英巫师决斗大赛
+All England Wizarding Duelling Competition：全英巫师决斗大赛
 Triwizard Tournament：三强争霸赛
 House Cup：学院杯
-Magic Is Might.：魔法即强权。
-Where your treasure is, there will your heart be also.：珍宝在何处，心也在何处。
+Magic Is Might：魔法即强权
+Where your treasure is, there will your heart be also：珍宝在何处，心也在何处
 Erised stra ebru oyt ube cafru oyt on wohsi：厄里斯斯特拉厄赫鲁阿伊特乌比卡弗鲁阿伊特昂沃赫斯
-The last enemy that shall be destroyed is death.：最后一个要消灭的敌人是死亡。
+The last enemy that shall be destroyed is death：最后一个要消灭的敌人是死亡
 Hogwarts School Song：霍格沃茨校歌
 Mudblood：泥巴种
 Weasley is Our King：韦斯莱是我们的王
@@ -1501,10 +1552,10 @@ Galleon：加隆
 Knut：纳特
 Sickle：西可
 Quibbler：《唱唱反调》
-A Beginner's Guide to Transfiguration：《初学变形指南》
-Adventures of Martin Miggs, the Mad Muggle：《疯麻瓜马丁·米格斯历险记》
+“A Beginner's Guide to Transfiguration”：《初学变形指南》
+“Adventures of Martin Miggs, the Mad Muggle”：《疯麻瓜马丁·米格斯历险记》
 A Guide to Advanced Transfiguration：《高级变形术指南》
-Advanced Potion-Making：《高级魔药制作》
+“Advanced Potion-Making”：《高级魔药制作》
 Advanced Rune Translation：《高级如尼文翻译》
 Common Apparition Mistakes and How to Avoid Them：《幻影显形常见错误及避免方法》
 Magical Me：《会魔法的我》
@@ -1518,14 +1569,14 @@ Sites of Historical Sorcery：《魔法名胜古迹》
 A History of Magic：《魔法史》
 Magical Hieroglyphs and Logograms：《魔法图符集》
 Magical Drafts and Potions：《魔法药剂与药水》
-Spellman's Syllabary：《魔法字音表》
+“Spellman's Syllabary”：《魔法字音表》
 Rune Dictionary：《魔文词典》
 One Thousand Magical Herbs and Fungi：《千种神奇药草及蕈类》
 Moste Potente Potions：《强力药剂》
 Tales of Beedle the Bard：《诗翁彼豆故事集》
 Practical Defensive Magic and Its Use Against the Dark Arts：《实用防御魔法及其对黑魔法的克制》
 Practical Potioneer：《实用魔药大师》
-Flesh-Eating Trees of the World：《食肉树大全》
+“Flesh-Eating Trees of the World”：《食肉树大全》
 Witch Weekly：《巫师周刊》
 Important Modern Magical：《现代魔法的重大发现》
 Travels with Trolls：《与巨怪同行》
@@ -1537,19 +1588,18 @@ Scarhead：疤头
 Pinhead：笨瓜
 Snivellus：鼻涕精
 Skingving Sneak Thief：臭大粪
-Know-it-all：万事通
+“Know-it-all”：万事通
 Wormtail：虫尾巴
 Padfoot：大脚板
 Boy Who Lived：大难不死的男孩儿
 Bighead Boy：大头男孩
-Loony：疯姑娘
-Mad-Eye：疯眼汉
+“Mad-Eye”：疯眼汉
 Hermy：赫米
 Dark Lord：黑魔王
-Half-Blood Prince：混血王子
+“Half-Blood Prince”：混血王子
 Prongs：尖头叉子
 Chosen One：救世主
-Won-Won：罗罗
+“Won-Won”：罗罗
 Perfect Percy：模范珀西
 Mollywobbles：莫丽小颤颤
 Phlegm：黏痰
@@ -1557,16 +1607,19 @@ Your Wheezy：你的韦崽
 Witherwing：蔫翼
 Penelope Clearwater：珀涅罗珀·克里尔沃特
 Humongous Bighead：奇大无比的脑袋
-You-Kown-Who：神秘人
-He-Who-Must-Not-Be-Named：神秘人
-He who Must Not Be Named：神秘人
+“You-Kown-Who”：神秘人
+“He-Who-Must-Not-Be-Named”：神秘人
 Cissy：西茜
 Jckle Ronnie：小罗尼
 Little Ronnie：小罗尼
 Weatherby：韦瑟比
-Miss Question-all：问题多小姐
+“Miss Question-all”：问题多小姐
 Miss Prissy：一本正经小姐
 Monny：月亮脸
+You Kown Who：神秘人
+Mad Eye：疯眼汉
+He who Must Not Be Named：神秘人
+Loony：疯姑娘
 
 禁翻词条：
 O.W.L.
