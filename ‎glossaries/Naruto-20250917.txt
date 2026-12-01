@@ -1,5 +1,5 @@
 维护者：weikun767@163.com
-版本号：1.2.3
+版本号：1.2.4
 更新时间：2026-02-01
 //本词条里包括了很多同义词条，原因是日语罗马音拼写有变体，以及洋太太们有时会出现拼写错误，于是会有一词多注或者错误词，比如Juken、jyuken、jyuuken都标注了柔拳，以提升翻译效果
 //有的可能有误，有正确翻译的请反馈我
@@ -447,8 +447,10 @@ Killer B：奇拉比
 Kurama：九喇嘛
 Kyuubi no Youko：九尾妖狐
 Kyuubi no Kitsune：九尾妖狐
-Kyubi Yoko=九尾 妖狐
 Kyuubi Yoko=九尾 妖狐
+Kyubi Yoko=九尾 妖狐
+kyuubi：九尾
+kyubi：九尾
 Kyubei：九尾
 Kyūbi：九尾
 Kyūbei：九尾
@@ -722,6 +724,7 @@ Chameleon：变色龙
 
 //错拼，容错用
 Uchih：宇智波
+Taijima：田岛
 Madra：斑
 Izuan：泉奈
 HIkaku,：火核
@@ -892,6 +895,7 @@ Kāma：楔
 ninken：忍犬
 nintori：忍鸟
 ninkame：忍龟
+Ninneko：忍猫
 Kugutsushi：傀儡师
 Kai：解
 ichaicha：亲热天堂
@@ -948,6 +952,7 @@ Rookie 9：新人九人组
 Kagome：笼中鸟
 bakakashi：笨卡卡
 bakashi：笨卡卡
+ahobito：白痴土
 usuratonkachi：超级大笨蛋
 Habanero：火红辣椒
 
