@@ -1,5 +1,5 @@
 维护者：weikun767@163.com
-版本号：1.0.7
+版本号：1.0.8
 更新时间：2025-10-07
 
 词条
@@ -116,7 +116,7 @@ Pansy Parkinson=潘西 帕金森
 Scorpius Hyperion Malfoy=斯科皮 许珀里翁 马尔福
 Vincent Crabbe=文森特 克拉布
 Theodore Nott=西奥多 诺特
-S. Fawcett：S.福西特
+“S. Fawcett”：S.福西特
 Eddie Carmichael=埃迪 卡米尔切
 Anthony Goldstein=安东尼 戈德斯坦
 Luna Lovegood=卢娜 洛夫古德
@@ -253,7 +253,7 @@ Amy Benson=埃里克 华莱
 Amy Benson=艾米 本森
 Billy Stubbs=比利 斯塔布斯
 Bob Hitchens=鲍勃 希群斯
-Mrs. Polkiss=波奇斯太太
+“Mrs. Polkiss”=波奇斯太太
 Dennis：丹尼
 Dennis Bishop=丹尼斯 毕肖普
 Deuter：多特
@@ -269,7 +269,7 @@ Dodgy Dirk=狡猾的德克
 Cole：科尔
 Creevey：克里维
 Cresswell：克莱斯韦
-Sr. Tom Riddle=老汤姆 里德尔
+“Sr. Tom Riddle”=老汤姆 里德尔
 Roberts：罗伯茨
 Martha：玛莎
 Mark Evans=马克 伊万斯
@@ -360,7 +360,7 @@ Bowman Wright=鲍曼 赖特
 Florean Fortescue=福洛林 福斯科
 Gregorovitch：格里戈维奇
 Caractacus Burkes=卡拉克塔库斯 博克
-Mr. Borgin：博金先生
+“Mr. Borgin”：博金先生
 Madam Rosmerta=罗斯默塔夫人
 Malkin：摩金
 Puddifoot：帕迪芙
@@ -569,11 +569,11 @@ Fawkes：福克斯
 Trevor：莱福
 Nagini：纳吉尼
 Crookshanks：克鲁克山
-Mrs. Norris：洛丽丝夫人
+“Mrs. Norris”：洛丽丝夫人
 Nagini：纳吉尼
 诺贝塔：Norberta
 Norbert：诺伯
-Mr. Tibbles：踢踢
+“Mr. Tibbles”：踢踢
 Fang：牙牙
 Transfiguration：变形课
 Herbology：草药课
@@ -1622,7 +1622,7 @@ He who Must Not Be Named：神秘人
 Loony：疯姑娘
 
 禁翻词条：
-O.W.L.
-N.E.W.T.
+“O.W.L.”
+“N.E.W.T.”
 OWL
 NEWT
