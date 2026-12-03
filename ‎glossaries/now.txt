@@ -261,6 +261,7 @@ Faruma：古间
 Fox：狐狸
 Fudo：不动
 Fugen：普玄
+Fuhaku：富白
 Fuji：不二
 Fūjin：风神
 Fujio：藤夫
@@ -499,6 +500,7 @@ Ikero：池路
 Ikigai：生存
 Ikki：一辉
 Ikoma：生间
+Ikotsu：尸骨
 Ikuko：育子
 Ikume：郁目
 Ikumi：郁美
@@ -868,6 +870,7 @@ Kumiko：久美子
 Kuni：国
 Kunio：国男
 Kunitsukami：国上
+Kunteki：国时
 Kura：仓本
 Kurei：暮影
 Kuren：红莲
@@ -1190,6 +1193,7 @@ Onikuma：鬼熊
 Ono：小野
 Ouju：王树
 Ouka：央花
+Oushi：央志
 Oonishi：大西
 Ōri：大里
 Oriana：织杏
@@ -1287,6 +1291,7 @@ Ryusei：龙清
 Ryo：凉
 Ryoko：凉子
 Ryota：凉太
+Ryouji：凉二
 Ryouta：凉太
 Ryougen：两玄
 Ryozo：凉藏
