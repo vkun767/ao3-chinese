@@ -15,6 +15,7 @@ Aikosa：相笠
 Aina：爱奈
 Aimi：爱美
 Aino：爱野
+Aiseki：爱石
 Airi：爱丽
 Akaashi：赤苇
 Akachi：赤地
@@ -1564,6 +1565,7 @@ Taiki：拓树
 Taira：平
 Taishi：太志
 Taiyo：太阳
+Taizen：泰藏
 Taka：鹰
 Takaba：鹰场
 Takahashi：高桥
@@ -1659,6 +1661,7 @@ Togichi：途吉
 Tohru：徹
 Toichi：卯一
 Tokage：蜥蜴
+Toki：常
 Tokinojin：时野人
 Tokimi：时君
 Tokiwa：常磬
