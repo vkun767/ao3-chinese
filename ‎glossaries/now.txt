@@ -1,5 +1,5 @@
 维护者：临时用
-版本号：1.0.9
+版本号：1.0.10
 更新时间：2025-10-26
  
 词条
@@ -369,6 +369,7 @@ Hatsumomo：初桃
 Hato：羽人
 Hatori：羽鸟
 Hawk：鹰
+Hayama：早山
 Hayami：速水
 Hayawara：隼原
 Hayao：隼夫
@@ -443,6 +444,7 @@ Hisao：久雄
 Hisato：久人
 Hishaku：飞针
 Hishiazu：平佐
+Hisoka：西索
 Hisui：翡翠
 Hitabi：火足
 Hitoka：仁香
@@ -1450,6 +1452,7 @@ Shionoya：盐谷
 Shiori：诗织
 Shioya：盐谷
 Shirabu：白部
+Shirakumo：白云
 Shiretoko：知床
 Shiro：白郎
 Shirobara：白原
@@ -1550,6 +1553,7 @@ Tadomi：忠臣
 Tadao：忠雄
 Tadaoki：忠兴
 Tadashi：忠
+Taeru：泰鲁
 Tagayasu：田谷
 Tahara：田原
 Tai：太
@@ -1628,6 +1632,7 @@ Tatsuya：拓也
 Tazuna：手纲
 Tekari：手刈
 Tenchi：天地
+Tenka：天香
 Tenshi：天志
 Tenshin：天信
 Tenu：哲沼
