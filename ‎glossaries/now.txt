@@ -1242,10 +1242,11 @@ Rausu：罗臼
 Rea：玲
 Rebun：礼文
 Rei：雷伊
-Reki：雷基
-Rekka：烈火
 Reiko：雷子
 Reina：玲奈
+Reishi：雷志
+Reki：雷基
+Rekka：烈火
 Ren：莲
 Renji：莲二
 Renju：千手
