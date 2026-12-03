@@ -1,5 +1,5 @@
 维护者：临时用
-版本号：1.0.8
+版本号：1.0.9
 更新时间：2025-10-26
  
 词条
@@ -126,6 +126,7 @@ Biei：别枝
 Biratori：鸟居
 Bishamon：毗沙门
 Bito：土
+Boar：野猪
 Botan：牡丹
 Bukimi：异诡
 Bukuri：武来
@@ -821,6 +822,7 @@ Kokkai：国海
 Koko：心子
 Kokoro：心郎
 Koma：驹
+Komachi：小町
 Komatsuna：小松菜
 Komoko：小茂子
 Komoto：河本
@@ -1121,6 +1123,7 @@ Nendosaki：念多崎
 Nene：宁宁
 Nezumi：鼠
 Niita：新田
+Nikkei：日界
 Nikkō：日光
 Niko：日子
 Nimori：仁森
@@ -1313,6 +1316,7 @@ Sagan：左岸
 Saho：沙穗
 Sahoma：沙穗间
 Saikiro：斋木郎
+Saiko：斋子
 Saito：斋藤
 Sajo：佐城
 Sajō：佐城
@@ -1626,6 +1630,7 @@ Tenzen：天全
 Teru:照
 Terumii:照美
 Terumi:照美
+Tetsuhide：铁秀
 Tetsuka：铁火
 Tetsuo：哲夫
 Tetsurou：哲郎
@@ -1646,6 +1651,7 @@ Toichi：卯一
 Tokage：蜥蜴
 Tokinojin：时野人
 Tokimi：时君
+Tokiwa：常磬
 Tokonoma：床间
 Tokyoma:常世间
 Tokuga：德贺
@@ -1762,6 +1768,7 @@ Wakizaka：胁坂
 Wakuza：度奈
 Wantanabe：渡边
 Wareme：雷梅
+Wasabi：野山葵
 Watanaka：渡川
 Watanuki：锦贯
 Watashi：渡中
@@ -1771,6 +1778,7 @@ Wolf：狼
 Yachiru：八千流
 Yadashige：矢田茂
 Yae：八重
+Yajirobu：矢次部
 Yakamaru：夜鸦丸
 Yakao：矢尾
 Yakeru：夜暮
@@ -2030,6 +2038,7 @@ Fǎng：仿
 Heika：陛下
 hiko：公子
 littermate：同窝兄弟
+Bishounen：美少年
 禁翻词条
 // 此区域区分大小写，用于保持原文
 Mada
