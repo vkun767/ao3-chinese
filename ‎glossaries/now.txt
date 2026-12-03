@@ -4,7 +4,7 @@
  
 词条
 // 限制大小写
-Abira：阿比良
+Abira：安平
 Adatara：安太良
 Ahiru：阿鹤
 Aika：爱华
@@ -88,6 +88,7 @@ Asami：朝美
 Asane：朝音
 Ashihara：芦原
 Ashino：芦野
+Ashoro：芦郎
 Aso：阿苏
 Asuhi：芦飞
 Asui：芦井
@@ -121,6 +122,8 @@ Benjiro：本次郎
 Benten：本滕
 Benzaiten：弁财天
 Betsukai：别刈
+Biei：别枝
+Biratori：鸟居
 Bishamon：毗沙门
 Bito：土
 Botan：牡丹
@@ -217,6 +220,7 @@ Douzaki：道崎
 Eagle：鹰
 Eboshi：乌兔
 Echo：艾可
+Ehime：英惠
 Eiichi：荣一
 Eijirō：英次郎
 Eiji：英二
@@ -244,6 +248,7 @@ Enjin：炎神
 Enshin：炎信
 Ensho：炎匠
 Eri：绘里
+Erimo：绘里桃
 Erika：绘里香
 Esai：惠斋
 Etsuko：悦子
@@ -263,7 +268,8 @@ Fujitora：藤虎
 Fuka：风花
 Fuki：吹树
 Fukito：福人
-Fukushima：福岛 
+Fukushima：福岛
+Fukuok：福冈
 Fumi：芙美
 Fumiko：文子
 Fumihiro：文宏
@@ -414,6 +420,7 @@ Hirako：平子
 Hiraku：平久
 Hirate：平手
 Hiro：广
+Hiroo：广尾
 Hiroaki：广明
 Hiroko：广子
 Hiroki：广树
@@ -433,6 +440,7 @@ Hisame：久雨
 Hisao：久雄
 Hisato：久人
 Hishaku：飞针
+Hishiazu：平佐
 Hisui：翡翠
 Hitabi：火足
 Hitoka：仁香
@@ -481,6 +489,7 @@ Ide：井手
 Iekatsu：家胜
 Igaku：伊角
 Igarashi：五十岚
+Ikamame：伊贺麻
 Ikari：碇
 Ikeda：池田
 Ikehara：池原
@@ -709,9 +718,12 @@ Keiki：圭树
 Keiko：圭子
 Keita：圭太
 Keisai：圭斋
+Keisha：佳纱
 Keisuke：圭介
+Keisuki：庆杉
 Ken：健
 Kenashi：毛无
+Kenbuchi：剑渊
 Kenesuku：兼助
 Kendou：剑道
 Kengo：健吾
@@ -729,8 +741,6 @@ Kentarou：健太郎
 Kenta：健太
 Kento：健人
 Kenzo：健藏
-Keisha：佳纱
-Keisuki：庆杉
 Ketoki：齐时
 KI：杀气
 Kichi：吉吉
@@ -851,6 +861,7 @@ Kukie：九家
 Kuma：熊
 Kumade：熊手
 Kumano：熊野
+Kumatori：熊取
 Kumiko：久美子
 Kuni：国
 Kunio：国男
@@ -879,6 +890,7 @@ Kyofu：京风
 Kyoguku：京枫
 Kyōgo：京吾
 Kyogo：京吾
+Kyogoku：京极
 Kyōmaru：京丸
 Kyōnari：京成
 Kyou：京
@@ -1129,6 +1141,7 @@ Nobuyoshi：信义
 Nobuyuki：信幸
 Nochi：野地
 Nodoka：希
+Nohine：诺欣
 Nojiriko：诺吉里
 Nōka：农稼
 Nomaka：野磨
@@ -1166,6 +1179,7 @@ Okinao：兴直
 Okita：冲田
 Okuninushi：大国
 Omezo：重藏
+Omine：大峰
 Omura：大村
 Onamuji：小沼
 Onikiri：鬼切
@@ -1173,6 +1187,7 @@ Onikuma：鬼熊
 Ono：小野
 Ouju：王树
 Ouka：央花
+Oonishi：大西
 Ōri：大里
 Oriana：织杏
 Orihimi：织女
@@ -1197,7 +1212,8 @@ Otsuno：小角
 Otter：水獭
 Ottota：乙太
 Owl：猫头鹰
-Ozawa ：小泽
+Ozawa ：大泽
+Ozora：大空
 Panda：熊猫
 Popo：波波
 Puma：山狮
@@ -1215,7 +1231,9 @@ Ran：兰花
 Ravana：罗波那
 Raven：雷文
 Rat：鼠
+Rausu：罗臼
 Rea：玲
+Rebun：礼文
 Rei：雷伊
 Reki：雷基
 Rekka：烈火
@@ -1538,6 +1556,7 @@ Takaba：鹰场
 Takahashi：高桥
 Takahiro：高宏
 Takahito：高人
+Takamaru：鹰丸
 Takame：高目
 Takamine：高峰
 Takane：高根
@@ -1583,6 +1602,7 @@ Tanzunaka：田中
 Tappei：达平
 Taramae：樽前
 Tarashi：樽志
+Taro：太郎
 Tarumae：樽前
 Tatsu：龙
 Tatsue:立枝
@@ -1620,6 +1640,7 @@ Tobira：扉
 Tobitsuki：扉月
 Toboe：狼雨
 Togakushi：户隐
+Togichi：途吉
 Tohru：徹
 Toichi：卯一
 Tokage：蜥蜴
@@ -1638,6 +1659,7 @@ Tomio：富雄
 Tomo：友希
 Tomoe：勾玉
 Tomoko：知子
+Tomomi：知美
 Tomotsu：友津
 Tomoya：知也
 Tomoyori：知纪
@@ -1658,6 +1680,7 @@ Toshiro：敏郎
 Toshitsugu：敏次
 Toshizo：敏藏
 Totsu：突
+Tottori：鸟取
 Touma：冬马
 Touya：冬谷
 Touzoku：盗贼
@@ -1720,6 +1743,7 @@ Umeno：梅野
 Umeo：梅尾
 Umi：宇美
 Umura：大村
+Urausu：浦白
 Uryu：​雨龙
 Usagi：兔
 Usami：宇佐美
@@ -1731,14 +1755,16 @@ Utau:歌
 Uzume：宇津
 Uzumoto：涡本
 Vinata：毗那多
+Wairu：怀鲁
 Wakae：若江
 Wakashi：渡中
-Watashi：渡中
-Watanaka：渡川
 Wakizaka：胁坂
+Wakuza：度奈
 Wantanabe：渡边
 Wareme：雷梅
+Watanaka：渡川
 Watanuki：锦贯
+Watashi：渡中
 Wazuki：和月
 Weasel：黄鼠狼
 Wolf：狼
@@ -1799,6 +1825,7 @@ Yorito：依人
 Yoritomo：赖朝
 Yoro：余郎
 Yoru：夜
+Yoshie：吉惠
 Yoshihiro：吉弘
 Yoshinori：吉德
 Yoshiro：义郎
