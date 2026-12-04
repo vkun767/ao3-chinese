@@ -1,5 +1,5 @@
 维护者：临时用
-版本号：1.0.10
+版本号：1.0.11
 更新时间：2025-10-26
  
 词条
@@ -1183,6 +1183,7 @@ Okami：狼
 Ōkami：狼
 Okano:冈野
 Okazaki：冈崎
+Oki：冲木
 Okimoto：奥本
 Okinao：兴直
 Okita：冲田
@@ -1880,6 +1881,7 @@ Yukio：由纪
 Yuko：优子
 Yūjima：由岛
 Yūma：由真
+Yuma：由真
 Yume：由梦
 Yumei：由梅
 Yumekawa：梦川
@@ -2053,6 +2055,7 @@ Heika：陛下
 hiko：公子
 littermate：同窝兄弟
 Bishounen：美少年
+Anjia：大哥
 禁翻词条
 // 此区域区分大小写，用于保持原文
 Mada
