@@ -309,6 +309,7 @@ Giichi：义一
 Gin：银
 Ginjirou：银次郎
 Ginjiro：银次郎
+Ginki：银纪
 Ginkaze：银风
 Gizu：吉兹
 Goda:乡田 
@@ -1007,6 +1008,7 @@ Minasu：美那须
 Minori：实里
 Minoru：稔
 Miriam：美利暗
+Misaki：美佐
 Misaki：美咲
 Misako：美咲子
 Misano：美野
@@ -1022,10 +1024,12 @@ Mitsuba：三叶
 Mitsue：三江
 Mitsuo：光雄
 Mitsuru：美弦
-Miori：美织
 Mio：澪
 Mioka：美夜香
+Miori：美织
+Miozumi：湖泉
 Miu：美羽
+Miuki：美纪
 Miwako：美和子
 Miwari：美割
 Miyagi：宫城
