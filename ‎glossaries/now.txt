@@ -1,5 +1,5 @@
 维护者：临时用
-版本号：1.0.11
+版本号：1.0.14
 更新时间：2025-10-26
  
 词条
@@ -121,6 +121,7 @@ Ashira：阿志良
 Ashoro：芦郎
 Askuzai：明日斋
 Aso：阿苏
+Asu：阿斯
 Asugawa：明日川
 Asuhi：芦飞
 Asui：芦井
@@ -995,6 +996,7 @@ Kaseya：风夜
 Kashi：卡西
 Kashikakashi：贤
 Kashio：柏尾
+Kashiwagi:柏木
 Kaskaden：瀑布
 Kasui：歌水
 Kasumi：霞
@@ -2160,6 +2162,8 @@ Sigma：西格玛
 Sita：悉多
 Soga：苏我
 Sohara：曾原
+Sōichirō：总一郎
+Soichiro：总一郎
 Soji：宗次
 Soma：宗马
 Sora：空
