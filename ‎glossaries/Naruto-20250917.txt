@@ -801,7 +801,7 @@ Konohagakura：木叶
 Zabzua：再不斩
 Suigetesu：水月
 Suigestu：水月
-Kiasme	鬼鲛
+Kiasme：鬼鲛
 Samehade：鲛肌
 Otogakrue：音忍村
 Obtio：带土
