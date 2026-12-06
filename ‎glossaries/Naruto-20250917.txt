@@ -1,5 +1,5 @@
 维护者：weikun767@163.com
-版本号：1.2.8
+版本号：1.2.9
 更新时间：2026-02-01
 //本词条里包括了很多同义词条，原因是日语罗马音拼写有变体，以及洋太太们有时会出现拼写错误，于是会有一词多注或者错误词，比如Juken、jyuken、jyuuken都标注了柔拳，以提升翻译效果
 //有的可能有误，有正确翻译的请反馈我
@@ -722,9 +722,14 @@ Uuhei：乌黑
 ninneko：忍猫
 Nekobaa：猫婆婆
 Chameleon：变色龙
+Kubisaki：首崎
+Mizugiwa：水際
+Kōza：光佐
+Kouza：光佐
+Shiromari：白猬
 
 //错拼，容错用
-Charasuk：恰拉助
+
 Shinboi：忍者
 Huyga：日向
 Uchih：宇智波
@@ -748,6 +753,7 @@ Sakrua：樱
 Sauske：佐助
 Saskue：佐助
 Saske:佐助
+Charasuke：恰拉助
 Itach：鼬
 Naurto：鸣人
 Narut：鸣人
@@ -757,6 +763,8 @@ Nauto：鸣人
 Shikimaru：鹿丸
 Minoto：水门
 Kakahsi：卡卡西
+Gamma：玄间
+Chouij：丁次
 Tobriama：扉间
 Tobiama：扉间
 Tobrama：扉间
@@ -1015,7 +1023,9 @@ Hebiichigo：蛇莓
 Chōtō Nuibari=长刀 缝针
 Dantō Kubikiribōchō=断刀 斩首大刀
 Kubikiribocho：斩首大刀
+Kubikiri Bocho=斩首 大刀
 Hiramekarei：双刃鲆
+Tessen：铁扇
 haragake：忍具包
 Kunai：苦无
 Kagemane：影子
@@ -1133,6 +1143,7 @@ jyuuken：柔拳
 Hakkesho：八卦掌
 Hakke：八卦
 Hakkesho：回天
+Kaiten：回天
 Rinnegan：轮回眼
 Animal Path：畜生道
 Gakido：饿鬼道
@@ -1203,6 +1214,7 @@ Kikaichū：寄坏虫
 Kidaichū：寄坏虫
 Kidaichu：寄坏虫
 Kidaichuu：寄坏虫
+Kikai：寄坏
 kochū：蛊虫
 kochu：蛊虫
 kochuu：蛊虫
