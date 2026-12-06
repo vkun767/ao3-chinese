@@ -1,5 +1,5 @@
 维护者：weikun767@163.com
-版本号：1.2.6
+版本号：1.2.7
 更新时间：2026-02-01
 //本词条里包括了很多同义词条，原因是日语罗马音拼写有变体，以及洋太太们有时会出现拼写错误，于是会有一词多注或者错误词，比如Juken、jyuken、jyuuken都标注了柔拳，以提升翻译效果
 //有的可能有误，有正确翻译的请反馈我
@@ -724,8 +724,10 @@ Nekobaa：猫婆婆
 Chameleon：变色龙
 
 //错拼，容错用
+Shinboi：忍者
 Huyga：日向
 Uchih：宇智波
+Uhciha：宇智波
 Taijima：田岛
 Madra：斑
 Madada：斑
@@ -733,11 +735,19 @@ Izuan：泉奈
 HIkaku,：火核
 Hiakaku：火核
 Kagamir：镜
+Kagama：镜
 Hoakge：火影
+Tusnade：纲手
+Sakrua：樱
 Sauske：佐助
 Saskue：佐助
+Saske:佐助
 Itach：鼬
 Narut：鸣人
+Nartuo：鸣人
+Naruro：鸣人
+Nauto：鸣人
+Shikimaru：鹿丸
 Minoto：水门
 Kakahsi：卡卡西
 Tobriama：扉间
@@ -746,17 +756,22 @@ Tobrama：扉间
 Tobirma：扉间
 Tobiirama：扉间
 Tobiramam：扉间
+Tobimara：扉间
 Tobiram：扉间
 Tobirama：扉间
 White Demon=白色 恶魔
 White Devil=白色 恶魔
 White Ghost=白色 幽灵
+Konaha：木叶
+Hogake：火影
 Senjo：千手
 Hashriama：柱间
 Hahsirama：柱间
 Hashrama：柱间
 Hashiramam：柱间
 Hashiram：柱间
+Bustuma：佛间
+Butsama：佛间
 MIto：水户
 Mitio：水户
 Batsuma：佛间
@@ -770,14 +785,17 @@ Nohora：野原
 Konohagakura：木叶
 Zabzua：再不斩
 Suigetesu：水月
+Suigestu：水月
 Samehade：鲛肌
 Otogakrue：音忍村
-Saske:佐助
+Obtio：带土
 Hagaromo：羽衣
 Hogoromo：羽衣
 Zetus：绝
 Zetzu：绝
-Suigestu：水月
+Zestu：绝
+Diedara：迪达拉
+Orichimar：大蛇丸
 
 通用词条
 //不限制大小写
