@@ -1,5 +1,5 @@
 维护者：临时用
-版本号：1.0.15
+版本号：1.0.16
 更新时间：2025-10-26
  
 词条
@@ -84,6 +84,7 @@ Amatsu：高天原
 Amatsuki：天槻
 Amatu：天津
 Amaya：天谷
+Amayo：天代
 Amazokano：天逆鉾
 Amehana：雨花
 Ami：亚美
@@ -167,6 +168,7 @@ Bakin：马琴
 Bakū：爆
 Banri：万里
 Barako：芭乐子
+Barry：巴里
 Bashira：柱
 Basho：芭蕉
 Bat：蝙蝠
@@ -191,6 +193,7 @@ Boar：野猪
 Bono：坊野
 Boshi：坊主
 Botan：牡丹
+Brynnie：布琳妮
 Bukimi：异诡
 Bukuri：武来
 Bull：布鲁
@@ -238,6 +241,7 @@ Chiroko：千吕子
 Chisai：千岁
 Chisaki：千咲
 Chisato：千里
+Chishima：千岛
 Chisie：千世惠
 Chitose：千岁
 Chiya：千雅
@@ -264,6 +268,7 @@ Choto：丁户
 Chou：蝶
 Choudai：丁大
 Chouei：丁英
+Chouij：丁次
 Choujiro：丁次郎
 Choujuurou：长十郎
 Chouka：丁华
@@ -410,6 +415,7 @@ Fukuok：福冈
 Fukuro：福朗
 Fukurō：福朗
 Fukushima：福岛
+Fukusuke：福助
 Fumi：芙美
 Fumihiro：文宏
 Fumiko：文子
@@ -433,6 +439,7 @@ Fushimi：伏见
 Fushito：伏人
 Futsunushi：经津主
 Fuugetsu：风月
+Fuun：风雪
 Fuyu：冬
 Fuyuharu：冬晴
 Fuyuki：冬树
@@ -444,11 +451,15 @@ Fuyuu：冬雨
 Gaku：岳
 Gamachu：蛤蟆崽
 Gamachū：蛤蟆崽
+Gamanidai：虾蟆台
+Gamanori：虾蟆
+Gamatoutou：虾蟆吞
 Gao：乡
 Garo：加路
 Garuda：迦楼罗
 Gassan：月山
 Gatou：贺藤
+Gatsu：月
 Gazeru：雅蝉
 Gazo：蛾藏
 Gecko：壁虎
@@ -462,6 +473,7 @@ Genkei：玄庆
 Genki：玄吉
 Genmai：玄米
 Gennai：玄奈
+Genno：源野
 Genta：玄太
 Genwaku：玄惑
 Genzo：元藏
@@ -486,6 +498,7 @@ Gōken：豪健
 Goro：五郎
 Gorou：五郎
 Goseki：五石
+Gosunkugi：五寸钉
 Gou：豪
 Gouawae：高瓦埃
 Gouryuuka：五龙华
@@ -558,6 +571,7 @@ Hanko：判子
 Hano：羽野
 Hansuke：半助
 Hanute：羽手
+Hanzaki：半鲵
 Harada：原田
 Haro：花罗
 Haromaru：春间
@@ -598,6 +612,7 @@ Hazuka：叶冢
 Hebisuke：赫助
 Heichi：平一
 Heiichiro：平一郎
+Heijomaru：平城丸
 Heike：平家
 Heisui：平水
 Heisuke：平助
@@ -622,6 +637,7 @@ Hidemaru：秀丸
 Hidemi：秀美
 Hidenori：秀则
 Hideo：英夫
+Hidero：日出郎
 Hideyoshi：秀吉
 Hiei：比续
 Hifumi：日富美
@@ -666,6 +682,7 @@ Hiori：火葵
 Hiragi：日暮
 Hirako：平子
 Hiraku：平久
+Hirameki：闪
 Hirasishin：平新
 Hirata：平田
 Hirate：平手
@@ -720,6 +737,7 @@ Hoitsu：丰津
 Hojicha：焙茶
 Hōki：伯奢
 Hokori：穗里
+Hokushin：北辰
 Hokuto：北斗
 Homaru：帆丸
 Homashi：帆增
@@ -815,6 +833,7 @@ Iname：稻目
 Inao：稻尾
 Inari：稻荷
 Inazuka：犬冢
+Inchiki：井树
 Indamo：印茂
 Inigo:井吾
 Inoba：井叶
@@ -899,6 +918,7 @@ Izuno：泉野
 Izuya：伊豆弥
 Jackal：豺
 Jaki：邪鬼
+Jako：蛇子
 Jakuchi:若知
 Jaruno：蛇吕
 Jashu：蛇首
@@ -989,6 +1009,7 @@ Kaiichi：海一
 Kaijin：海神
 Kaika：海花
 Kaiko：海光
+Kaikou：海光
 Kaio：海王
 Kairi：海里
 Kaisa：海沙
@@ -1001,6 +1022,7 @@ Kaiya：海也
 Kaiyo：海阳
 Kaizu：海津
 Kaji：梶
+Kajika：河鹿
 Kajima：梶间
 Kaju：卡朱
 Kaka：卡卡
@@ -1009,6 +1031,7 @@ Kaki：柿
 Kako：小鹿
 Kakuchi：角地
 Kakuriyoōkami：幽世狼
+Kakurou：觉郎
 Kakuto：角人
 Kamano：釜野
 Kamatari：镰太
@@ -1051,6 +1074,7 @@ Kankaro：勘太郎
 Kanna：神无
 Kannon：观音
 Kanon：卡农
+Kantokusha：监管
 Kanzo：勘藏
 Kanzō：勘藏
 Kao：花央
@@ -1058,6 +1082,7 @@ Kaori：香织
 Kaoru：薰
 Kara：空
 Karashina：辛菜
+Karen：凯伦
 Kari：狩
 Kariho：狩穗
 Kasahara：笠原
@@ -1098,6 +1123,7 @@ Kawako：川子
 Kawamura：川村
 Kawasemi：川蝉
 Kawata：川田
+Kawauso：川獭
 Kawerama：替间
 Kaya：香耶
 Kayasa：草彩
@@ -1264,6 +1290,7 @@ Kodoma：幸玉
 Koen：光炎
 Koenma：光麿
 Kofude：小笔
+Kofuku：弘福
 Kōga：甲贺
 Koganei：小金井
 Kogarashi：寒风
@@ -1287,6 +1314,7 @@ Kokuto：国东
 Koma：驹
 Komachi：小町
 Komatsuna：小松菜
+Komei：寇明
 Komizu：小水
 Komoko：小茂子
 Komori：小森
@@ -1294,6 +1322,7 @@ Komoto：河本
 Kon：绀
 Konaru：河鸣
 Kono：河野
+Korega：科雷加
 Koresue：惟末
 Koro：转
 Korō：转
@@ -1345,6 +1374,7 @@ Kukie：九家
 Kuma：熊
 Kumade：熊手
 Kumano：熊野
+Kumataka：熊鹰
 Kumatori：熊取
 Kumiko：久美子
 Kumojiro：云次郎
@@ -1412,6 +1442,7 @@ Kyuu：九
 Kyuwa：久和
 Leia：雷亚
 Leopard：豹
+Lina：莉娜
 Lion：狮
 Lynx：猞猁
 Lysithea：莉西缇娅
@@ -1419,6 +1450,8 @@ Mabo：真保
 Maboroshi：幻
 Machiko：真知子
 Madada：马驮
+Maddie：玛蒂
+Madeline：玛德琳
 Maehar：前原
 Maen：前
 Magohachi：孙八
@@ -1439,6 +1472,7 @@ Mamochi：桃地
 Mamoru：守
 Mamura：真村
 Mana：真名
+Manabu：学
 Manaka：真中
 Manami：爱美
 Manchira：万千良
@@ -1503,6 +1537,7 @@ Meiko：明子
 Meio：明尾
 Meiri：美里
 Mekkyaku：灭却
+Melmoth：梅尔莫斯
 Mer：美人鱼
 Mezo：梅佐
 Mibu：壬生
@@ -1514,6 +1549,7 @@ Midori：绿
 Midorikatabami：绿片喰
 Mie：美惠
 Mifuyu：美冬
+Migaki：磨
 Mihi：美希
 Mihiro：美弘
 Miho：美惠
@@ -1556,6 +1592,7 @@ Mioka：美夜香
 Miokawa：三尾川
 Miori：美织
 Miozumi：湖泉
+Miraiya：米来也
 Miriam：美利暗
 Miriko：美里子
 Misa：美沙
@@ -1574,6 +1611,7 @@ Mitari：三垂
 Mitohime：水户姬
 Mitoko：水户子
 Mitokoda：水户田
+Mitoku：三德
 Mitshiro：三城
 Mitsu：三
 Mitsuba：三叶
@@ -1603,6 +1641,7 @@ Miyoko：美代子
 Miyori：美依
 Miyu：美羽
 Miyuu：美羽
+Mizugiwa：水際
 Mizuho：水穗
 Mizumi：水见
 Mizuna：水奈
@@ -1645,6 +1684,7 @@ Motoki：元木
 Motomine：本峰
 Motoshige：元重
 Mouse：耗
+Mousou：孟宗
 Mozuku：水云
 Mroow：姆罗
 Mubi：穆比
@@ -1675,7 +1715,9 @@ Naeto：奈人
 Nagahide：长秀
 Nagaki：永木
 Nagamine：长峰
+Naganori：长则
 Naganuma：长沼
+Nagare：流
 Nagareru：流
 Nagasi：渚
 Nagataka：长高
@@ -1702,6 +1744,7 @@ Nanako：奈奈子
 Nanami：七海
 Nanashi：无名
 Nano：奈乃
+Nanto：南斗
 Nao：直
 Naohime：直姬
 Naoka：直香
@@ -1752,6 +1795,7 @@ Nemuru：眠
 Nendosaki：念多崎
 Nene：宁宁
 Neri：祢里
+Netsui：热井
 Nezu：根津
 Nezumi：鼠
 Nichirin：日轮
@@ -1895,6 +1939,7 @@ Ouka：央花
 Ouki：大木
 Oushi：央志
 Outguard：外部守卫
+Owashi：大鹫
 Owl：猫头鹰
 Oyone：小夜
 Oza：王座
@@ -2015,6 +2060,7 @@ Rutori：瑠鸟
 Ryo：凉
 Ryoko：凉子
 Ryoma：龙马
+Ryosen：凉泉
 Ryosuke：凉介
 Ryota：凉太
 Ryouga：凉牙
@@ -2047,6 +2093,7 @@ Sabi：荆
 Sabigata：荆棘
 Sabigata：荆棘
 Sabimaru：锖丸
+Sabiru：佐卑留
 Saburo：三郎
 Saburo：三郎
 Saburō：三郎
@@ -2056,9 +2103,11 @@ Sachiko：幸子
 Sachiya：幸也
 Sadako：贞子
 Sadao：贞夫
+Sae：冴
 Saehara：冴原
 Sagami：相模
 Sagan：左岸
+Sagi：沙木
 Saho：沙穗
 Sahoma：沙穗间
 Saika：杂贺
@@ -2110,6 +2159,7 @@ Sarumino：猿蓑
 Sarurobi：猿飞
 Sas：小佐
 Sasaki：佐佐木
+Sasame：笹芽
 Sasu：佐
 Sataku：佐久
 Satetsu：佐铁
@@ -2132,6 +2182,7 @@ Sayo：沙世
 Sayuki：沙雪
 Sayuri：佐百合
 Sazaki：佐崎
+Sazanami：涟
 Schlaufe：绳套
 Scorpion：蝎子
 Sebamaru：濑羽丸
@@ -2150,6 +2201,7 @@ Seishi：清史
 Seishiro：清史郎
 Seishirō：清史郎
 Seki：关
+Sembei：煎饼
 Semi：小蝉
 Sen：千
 Sendai：仙台
@@ -2167,6 +2219,7 @@ Sesshoumaru：杀生丸
 Seto：濑户
 Setsuko：节子
 Setsushi：节志
+Shabadaba：沙巴达巴
 Shachi：佐幸
 Shamon：沙蒙
 Shedo：濑户
@@ -2286,6 +2339,7 @@ Shorin：小林
 Shosen：胜战
 Shōsen：胜战
 Shota：翔太
+Shotoku：圣德
 Shou：寿
 Shouja：祥蛇
 Shoujiro：正次郎
@@ -2323,6 +2377,7 @@ Sōichirō：总一郎
 Soji：宗次
 Soma：宗马
 Soph：索芙
+Sophie：苏菲
 Sora：空
 Soraku：空乐
 Soramaru：空丸
@@ -2336,9 +2391,11 @@ Souka：宗花
 Soukka：宗花
 Souma：宗马
 Souseki：漱石
+Sousetsu：宗雪
 Souta：宗太
 Souya：宗也
 Sozen：宗禅
+Stacy：斯泰西
 Subaru：昴
 Suda：顺田
 Sudou：顺堂
@@ -2382,6 +2439,7 @@ Sutemi：舍身
 Suto：须藤
 Suwa：诹访
 Suwanose：诹访部
+Suzu：铃
 Suzue：铃江
 Suzuka：铃香
 Suzuki：铃木
@@ -2438,6 +2496,7 @@ Takahashi：高桥
 Takahiro：高宏
 Takahito：高人
 Takai：高井
+Takajo：鹰条
 Takamaru：鹰丸
 Takame：高目
 Takamine：高峰
@@ -2450,6 +2509,7 @@ Takara：宝
 Takarama：宝间
 Takase：高濑
 Takashi：高志
+Takatori：鹰取
 Takauji：尊氏
 Takaya：贵也
 Takeda：武田
@@ -2482,6 +2542,7 @@ Tamaryo：玉良
 Tamaryō：玉良
 Tamashi：魂
 Tamashī：魂
+Tamashiro：玉城
 Tamayo：玉代
 Tamayori：玉依
 Tamotsu：保
@@ -2561,8 +2622,10 @@ Toboe：狼雨
 Tocchi：翔吉
 Tochi：东池
 Tōchi：东池
+Todai：藤台
 Todao：忠雄
 Todão：忠雄
+Todoroki：轰
 Togakushi：户隐
 Togane：户金
 Togetsu：渡月
@@ -2577,6 +2640,7 @@ Tokage：蜥蜴
 Tokaku：十角
 Tōkatsuchi no Jutsu：透过土之术
 Toki：常
+Tokichi：德吉
 Tokimi：时君
 Tokinojin：时野人
 Tokiri：时利
@@ -2745,6 +2809,7 @@ Uzumoto：涡本
 Uzusio：涡潮
 Vinata：毗那多
 Wagarashi：和良志
+Wagurashi：和栗
 Wairu：怀鲁
 Wakae：若江
 Wakame：裙带菜
@@ -2768,6 +2833,7 @@ Watanabe：渡边
 Watanaka：渡川
 Watane：绵音
 Watanuki：锦贯
+Watari：渡
 Wataru：渡
 Watashi：渡中
 Wazuki：和月
@@ -2887,6 +2953,7 @@ Yosuke：洋介
 Yota：洋太
 Yotsuba：四叶
 Yotsuki：四木
+Youbirin：阳日铃
 Youko：洋子
 Youma：妖魔
 Ysuyoshi：康良
