@@ -724,13 +724,22 @@ Nekobaa：猫婆婆
 Chameleon：变色龙
 
 //错拼，容错用
+Huyga：日向
 Uchih：宇智波
 Taijima：田岛
 Madra：斑
+Madada：斑
 Izuan：泉奈
 HIkaku,：火核
 Hiakaku：火核
 Kagamir：镜
+Hoakge：火影
+Sauske：佐助
+Saskue：佐助
+Itach：鼬
+Narut：鸣人
+Minoto：水门
+Kakahsi：卡卡西
 Tobriama：扉间
 Tobiama：扉间
 Tobrama：扉间
@@ -742,6 +751,7 @@ Tobirama：扉间
 White Demon=白色 恶魔
 White Devil=白色 恶魔
 White Ghost=白色 幽灵
+Senjo：千手
 Hashriama：柱间
 Hahsirama：柱间
 Hashrama：柱间
@@ -756,14 +766,18 @@ Hyuug：日向
 Inzuka：犬冢
 Inukuza：犬冢
 Inumuzuk：犬冢
+Nohora：野原
 Konohagakura：木叶
 Zabzua：再不斩
 Suigetesu：水月
+Samehade：鲛肌
 Otogakrue：音忍村
 Saske:佐助
 Hagaromo：羽衣
 Hogoromo：羽衣
 Zetus：绝
+Zetzu：绝
+Suigestu：水月
 
 通用词条
 //不限制大小写
