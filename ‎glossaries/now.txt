@@ -1,5 +1,5 @@
 维护者：临时用
-版本号：1.0.13
+版本号：1.0.11
 更新时间：2025-10-26
  
 词条
@@ -317,6 +317,8 @@ Ebizu：惠比祖
 Eboshi：乌兔
 Echo：艾可
 Edawari：枝割
+Endo：炎土
+Endō：炎土
 Ehime：英惠
 Eichi：英智
 Eiichi：荣一
@@ -370,6 +372,7 @@ Fuji：不二
 Fujimori：藤森
 Fujimoto：藤本
 Fūjin：风神
+Fujino：藤野
 Fujio：藤夫
 Fujioka：藤冈
 Fujita：藤田
@@ -2762,9 +2765,7 @@ Zasso：扎索
 Zebra：斑马
 Zenko：善光
 Zeph：泽夫
-Zestu：绝
 Zetsubou：绝望
-Zetzu：绝
 Zou:象
 Zugara：祖罗
 Zumo：相扑
