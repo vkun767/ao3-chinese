@@ -1704,9 +1704,8 @@ Myo：美代
 Myoga：妙雅
 Myojo：明星
 Myoken：妙见
-Myoko：妙高
-Myōkō：妙高
-Myoukou：妙高
+Myouken：妙见
+Myōken：妙见
 Nadeshiko：抚子
 Nae：苗
 Naeba：苗场
@@ -2627,6 +2626,8 @@ Todao：忠雄
 Todão：忠雄
 Todoroki：轰
 Togakushi：户隐
+​Tōgakushi：户隐
+​Tougakushi：户隐
 Togane：户金
 Togetsu：渡月
 Togichi：途吉
