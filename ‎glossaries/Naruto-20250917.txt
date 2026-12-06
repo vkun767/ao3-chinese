@@ -1,5 +1,5 @@
 维护者：weikun767@163.com
-版本号：1.2.7
+版本号：1.2.8
 更新时间：2026-02-01
 //本词条里包括了很多同义词条，原因是日语罗马音拼写有变体，以及洋太太们有时会出现拼写错误，于是会有一词多注或者错误词，比如Juken、jyuken、jyuuken都标注了柔拳，以提升翻译效果
 //有的可能有误，有正确翻译的请反馈我
@@ -724,10 +724,14 @@ Nekobaa：猫婆婆
 Chameleon：变色龙
 
 //错拼，容错用
+Charasuk：恰拉助
 Shinboi：忍者
 Huyga：日向
 Uchih：宇智波
 Uhciha：宇智波
+Uchicha：宇智波
+Uciha：宇智波
+Uhicha：宇智波
 Taijima：田岛
 Madra：斑
 Madada：斑
@@ -737,12 +741,15 @@ Hiakaku：火核
 Kagamir：镜
 Kagama：镜
 Hoakge：火影
+Jiriya：自来也
+Saratobi：猿飞
 Tusnade：纲手
 Sakrua：樱
 Sauske：佐助
 Saskue：佐助
 Saske:佐助
 Itach：鼬
+Naurto：鸣人
 Narut：鸣人
 Nartuo：鸣人
 Naruro：鸣人
@@ -786,6 +793,7 @@ Konohagakura：木叶
 Zabzua：再不斩
 Suigetesu：水月
 Suigestu：水月
+Kiasme	鬼鲛
 Samehade：鲛肌
 Otogakrue：音忍村
 Obtio：带土
@@ -795,7 +803,9 @@ Zetus：绝
 Zetzu：绝
 Zestu：绝
 Diedara：迪达拉
+Dediara：迪达拉
 Orichimar：大蛇丸
+Garra：我爱罗
 
 通用词条
 //不限制大小写
