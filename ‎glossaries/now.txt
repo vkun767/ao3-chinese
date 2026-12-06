@@ -1623,6 +1623,7 @@ Mitsuri：蜜璃
 Mitsuru：美弦
 Miu：美羽
 Miuki：美纪
+Miwa：美和
 Miwako：美和子
 Miwari：美割
 Miya：宫
@@ -2288,6 +2289,8 @@ Shinonome：东云
 Shinsei：新星
 Shinta：新太
 Shintaro：慎太郎
+Shintarō：慎太郎
+Shintarou：慎太郎
 Shinzo：慎藏
 Shio：盐
 Shioken：栞园
