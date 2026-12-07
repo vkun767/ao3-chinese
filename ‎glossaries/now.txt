@@ -1,5 +1,5 @@
 维护者：临时用
-版本号：1.0.17
+版本号：1.0.18
 更新时间：2025-10-26
  
 词条
@@ -395,7 +395,7 @@ Doi：土井
 Doji：童子
 Dōjun：道顺
 Doki：土岐
-Dokuzetsu：毒舌
+Dokuzetsu：毒绝
 Domoz：百舌
 Doppo：道步
 Dosei：土星
@@ -2335,8 +2335,6 @@ Onuma：大沼
 Ookami：狼
 Ookumo：大云
 Oonishi：大西
-Oonoki：大野木
-Ootsutsuki：大月
 Ōri：大里
 Oriana：织杏
 Orihimi：织女
