@@ -1,5 +1,5 @@
 维护者：weikun767@163.com
-版本号：1.2.9
+版本号：1.2.10
 更新时间：2026-02-01
 //本词条里包括了很多同义词条，原因是日语罗马音拼写有变体，以及洋太太们有时会出现拼写错误，于是会有一词多注或者错误词，比如Juken、jyuken、jyuuken都标注了柔拳，以提升翻译效果
 //有的可能有误，有正确翻译的请反馈我
@@ -679,6 +679,8 @@ Kamizuru Jibachi=上水流 地蜂
 //通灵兽相关
 Myobokuzan：妙木山
 Myobuku：妙木山
+Myoboku：妙木山
+Myobokuzan：妙木山
 Gamamaru：蛤蟆丸
 Fukasaku：深作
 Shima：志麻
@@ -729,7 +731,7 @@ Kouza：光佐
 Shiromari：白猬
 
 //错拼，容错用
-
+Diamyo：大名
 Shinboi：忍者
 Huyga：日向
 Uchih：宇智波
@@ -738,8 +740,17 @@ Uchicha：宇智波
 Uciha：宇智波
 Uhicha：宇智波
 Taijima：田岛
+Tajiima：田岛
+Tahima：田岛
+Ororchimaru：大蛇丸
+Madera：斑
+Maadara：斑
+Madaray：斑
 Madra：斑
+Madraa：斑
 Madada：斑
+Madaea：斑
+Madar：斑
 Izuan：泉奈
 HIkaku,：火核
 Hiakaku：火核
@@ -760,11 +771,19 @@ Narut：鸣人
 Nartuo：鸣人
 Naruro：鸣人
 Nauto：鸣人
+Nsruto：鸣人
 Shikimaru：鹿丸
 Minoto：水门
 Kakahsi：卡卡西
+Kakash：卡卡西
+Kakshi：卡卡西
 Gamma：玄间
 Chouij：丁次
+Yamanak：山中
+Kawarma：瓦间
+Dazou：团藏
+Toirama：扉间
+Tobiarma：扉间
 Tobriama：扉间
 Tobiama：扉间
 Tobrama：扉间
@@ -774,17 +793,26 @@ Tobiramam：扉间
 Tobimara：扉间
 Tobiram：扉间
 Tobirama：扉间
+Tobiarama：扉间
+Tobirmaa：扉间
+Toibirama：扉间
 White Demon=白色 恶魔
 White Devil=白色 恶魔
 White Ghost=白色 幽灵
 Konaha：木叶
 Hogake：火影
 Senjo：千手
+Hashimara：柱间
+Haahirama：柱间
 Hashriama：柱间
 Hahsirama：柱间
 Hashrama：柱间
 Hashiramam：柱间
+Hahirama：柱间
 Hashiram：柱间
+Hashiarama：柱间
+Hasshirama：柱间
+Hasirama：柱间
 Bustuma：佛间
 Butsama：佛间
 MIto：水户
@@ -793,6 +821,7 @@ Batsuma：佛间
 Kawaram：瓦间
 Hyugga：日向
 Hyuug：日向
+Hizruzen：日斩
 Inzuka：犬冢
 Inukuza：犬冢
 Inumuzuk：犬冢
@@ -801,7 +830,7 @@ Konohagakura：木叶
 Zabzua：再不斩
 Suigetesu：水月
 Suigestu：水月
-Kiasme：鬼鲛
+Kiasme	鬼鲛
 Samehade：鲛肌
 Otogakrue：音忍村
 Obtio：带土
@@ -814,7 +843,12 @@ Diedara：迪达拉
 Dediara：迪达拉
 Orichimar：大蛇丸
 Garra：我爱罗
-
+Gaare：我爱罗
+Garaa：我爱罗
+Irka：伊鲁卡
+Iuka：伊鲁卡
+Iruak：伊鲁卡
+Iruk：伊鲁卡
 通用词条
 //不限制大小写
 
@@ -829,6 +863,19 @@ Kusagakure：草隐村
 Kumogakure：云隐村
 Kirigakure：雾隐村
 Hi no Kuni：火之国
+Hidden Swamp：沼隐
+Hidden Grass：草隐
+Hidden Rain：雨隐
+Hidden Mist：雾隐
+Hidden Cloud：云隐
+Hidden Rock：岩隐
+Hidden Sand：砂隐
+Hidden Waterfall：瀑隐
+Land of Waves：波之国
+Hidden Village：隐村
+Hidden Sound：音隐
+Hidden Valley：谷隐
+Hidden Lightning：雷隐
 Hidden Leaf：木叶隐村
 Konohagakure no Sato：木叶隐村
 Konohagakure：木叶隐村
@@ -1110,6 +1157,7 @@ dojutsu：瞳术
 “Shin-Gi-Tai”：心技身
 
 //瞳术、血继限界相关
+Mangeyko：万花筒
 Mangekyo：万花筒
 Mangekyō：万花筒
 Mangekyou：万花筒
@@ -1334,6 +1382,7 @@ Komon：顾问
 jiji：爷爷
 Anija：兄长
 Anjia：兄长
+Anja：兄长
 Aniki：哥哥
 Aneue：姐姐
 Imouto：妹妹
