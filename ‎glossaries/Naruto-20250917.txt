@@ -870,7 +870,7 @@ Hidden Mist：雾隐
 Hidden Cloud：云隐
 Hidden Rock：岩隐
 Hidden Sand：砂隐
-Hidden Waterfall：瀑隐
+Hidden Waterfall：泷隐
 Land of Waves：波之国
 Hidden Village：隐村
 Hidden Sound：音隐
