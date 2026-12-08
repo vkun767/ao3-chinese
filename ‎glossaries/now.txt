@@ -227,6 +227,7 @@ Beni：红梨
 Benjiro：本次郎
 Benten：本滕
 Benzaiten：弁财天
+Bethany：贝瑟妮
 Betsukai：别刈
 Betuskai：别刈
 Bibi：比比
@@ -2705,9 +2706,7 @@ Sendai：仙台
 Senj：先司
 Senja：仙蛇
 Senji：千治
-Senjo：战场
 Senjuro：千寿郎
-Senjuu：千住
 Senkichi：千吉
 Senna：千奈
 Senpuu：旋风
