@@ -1,5 +1,5 @@
 维护者：weikun767@163.com
-版本号：1.2.11
+版本号：1.2.12
 更新时间：2026-02-01
 //本词条里包括了很多同义词条，原因是日语罗马音拼写有变体，以及洋太太们有时会出现拼写错误，于是会有一词多注或者错误词，比如Juken、jyuken、jyuuken都标注了柔拳，以提升翻译效果
 //有的可能有误，有正确翻译的请反馈我
@@ -274,9 +274,11 @@ Hebi：蛇
 
 //砂忍
 Sabaku no Gaara:砂瀑之我爱罗
+Sabuku no Gaara:砂瀑之我爱罗
 Gaara of the Desert:砂瀑之我爱罗
 Sabaku：砂瀑
 Subaku：砂瀑
+Sabuku：砂瀑
 Suna no Sankyoudai：砂之三姐弟
 Sand Siblings：砂之三姐弟
 Gaara：我爱罗
@@ -804,6 +806,8 @@ White Ghost=白色 幽灵
 Konaha：木叶
 Hogake：火影
 Senjo：千手
+Senjuu：千手
+Itchy：鼬
 Hashimara：柱间
 Haahirama：柱间
 Hashriama：柱间
@@ -895,6 +899,7 @@ Amegakure：雨隐村
 Takigakure：泷隐村
 Yugakure：汤隐村
 Dazna：波之国
+Oto：音忍
 Uchiha compound：宇智波族地
 Senju compound：千手族地
 Mountains Graveyard：山岳墓场
@@ -1232,6 +1237,7 @@ no jutsu：之术
 Henge：变身
 Bushin：分身
 Bunshin：分身
+Kawirimi：替身
 Kawarimi：替身
 Kawamiri：替身
 shadow clone：影分身
@@ -1475,6 +1481,8 @@ ryō：两
 bon festival：盂兰盆节
 Obon：盂兰盆节
 Urabon：盂兰盆节
+Itadakimasu：我开动了
+Konichiwa：你好
 
 禁翻词条
 Alpha
