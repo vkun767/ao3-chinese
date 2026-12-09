@@ -231,12 +231,6 @@ Gengo：源吾
 
 //音忍
 Orochimaru：大蛇丸
-Orcochimaru：大蛇丸
-Orochiamru：大蛇丸
-Orocimaru：大蛇丸
-Orochimru：大蛇丸
-Orochomaru：大蛇丸
-Orochimaur：大蛇丸
 Yakushi Nonou=药师 野乃宇
 Yakushi Nono=药师 野乃宇
 Yakushi Nonō=药师 野乃宇
@@ -690,11 +684,13 @@ Fukasaku：深作
 Shima：志麻
 Gamabunta：蛤蟆文太
 Gammabunta：蛤蟆文太
+Gammabuta：蛤蟆文太
 Gamakichi：蛤蟆吉
 Gamatatsu：蛤蟆龙
 Gamaken：蛤蟆健
 GamaHiro：蛤蟆广
 Gamaro：蛤蟆罗
+Gamariki：蛤蟆力
 Enkouou Enma=猿猴王 猿魔
 Ryuchido：龙地洞
 Ryuchi：龙地洞
@@ -747,6 +743,14 @@ Taijima：田岛
 Tajiima：田岛
 Tahima：田岛
 Ororchimaru：大蛇丸
+Orcochimaru：大蛇丸
+Orochiamru：大蛇丸
+Orochimaur：大蛇丸
+Orochomaru：大蛇丸
+Orchimaru：大蛇丸
+Orocimaru：大蛇丸
+Orochimru：大蛇丸
+Enui:盐水
 Madera：斑
 Maadara：斑
 Madaray：斑
@@ -770,6 +774,7 @@ Saskue：佐助
 Saske:佐助
 Charasuke：恰拉助
 Itach：鼬
+Uzuamki：漩涡
 Naurto：鸣人
 Narut：鸣人
 Nartuo：鸣人
@@ -782,6 +787,7 @@ Kakahsi：卡卡西
 Kakash：卡卡西
 Kakshi：卡卡西
 Gamma：玄间
+Radiou：雷同
 Chouij：丁次
 Yamanak：山中
 Kawarma：瓦间
@@ -840,6 +846,7 @@ Kiasme	鬼鲛
 Samehade：鲛肌
 Otogakrue：音忍村
 Obtio：带土
+Obitio：带土
 Hagaromo：羽衣
 Hogoromo：羽衣
 Zetus：绝
@@ -855,6 +862,9 @@ Irka：伊鲁卡
 Iuka：伊鲁卡
 Iruak：伊鲁卡
 Iruk：伊鲁卡
+Iruko：伊鲁卡
+Shikamau：鹿丸
+
 通用词条
 //不限制大小写
 
@@ -1033,7 +1043,13 @@ Godaimē：五代目
 Godaime：五代目
 Rokudaime：六代目
 Nanadaime：七代目
+Kiri no Shinobigatana Shichinin Shuu：雾忍忍刀七人众
+Shinobigatana Shichinin Shuu：忍刀七人众
+Shinobigatana Shichinin Shu：忍刀七人众
+Shinobigatana Shichinin：忍刀七人众
 Shinobigatana Shichininshu=忍刀 七人众
+Shichinin：七人众
+Kirigakure no Sato：雾忍隐村之里
 Shisui no Shunshin：瞬身止水
 Shunshin no Shisui：瞬身止水
 Shunshin Shisui：瞬身止水
@@ -1483,6 +1499,16 @@ Obon：盂兰盆节
 Urabon：盂兰盆节
 Itadakimasu：我开动了
 Konichiwa：你好
+//备用自选
+Ame雨忍
+Sage仙人
+Guy凯
+Wave波之国
+Rain雨忍
+Mist雾忍
+Sand砂忍
+Sound音忍
+Cloud云忍
 
 禁翻词条
 Alpha
