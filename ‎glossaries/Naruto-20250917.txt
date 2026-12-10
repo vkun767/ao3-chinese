@@ -1,5 +1,5 @@
 维护者：weikun767@163.com
-版本号：1.2.13
+版本号：1.2.14
 更新时间：2026-02-01
 //本词条里包括了很多同义词条，原因是日语罗马音拼写有变体，以及洋太太们有时会出现拼写错误，于是会有一词多注或者错误词，比如Juken、jyuken、jyuuken都标注了柔拳，以提升翻译效果
 //有的可能有误，有正确翻译的请反馈我
@@ -775,6 +775,7 @@ Saske:佐助
 Charasuke：恰拉助
 Itach：鼬
 Uzuamki：漩涡
+Uzumkai：漩涡
 Naurto：鸣人
 Narut：鸣人
 Nartuo：鸣人
@@ -809,6 +810,7 @@ Toibirama：扉间
 White Demon=白色 恶魔
 White Devil=白色 恶魔
 White Ghost=白色 幽灵
+Hiraijin：飞雷神
 Konaha：木叶
 Hogake：火影
 Senjo：千手
@@ -842,7 +844,7 @@ Konohagakura：木叶
 Zabzua：再不斩
 Suigetesu：水月
 Suigestu：水月
-Kiasme：鬼鲛
+Kiasme	鬼鲛
 Samehade：鲛肌
 Otogakrue：音忍村
 Obtio：带土
@@ -864,6 +866,7 @@ Iruak：伊鲁卡
 Iruk：伊鲁卡
 Iruko：伊鲁卡
 Shikamau：鹿丸
+Shikmaru：鹿丸
 
 通用词条
 //不限制大小写
@@ -944,6 +947,7 @@ Dananahan：第七班
 Hachihan：第八班
 Juppan：第十班
 Kage：影
+Gokage：五影
 Hokage：火影
 Mizukage：水影
 Kazekage：风影
@@ -951,6 +955,7 @@ Raikage：雷影
 Tsuchikage：土影
 Otokage：音影
 Uzukage：涡影
+Kusakage：草影
 Kumo：云忍
 Kiri：雾忍
 Suna：砂忍
@@ -1083,6 +1088,7 @@ bakashi：笨卡卡
 ahobito：白痴土
 usuratonkachi：超级大笨蛋
 Habanero：火红辣椒
+Nindo：忍道
 
 //武器物品
 Gumbai：军配团扇
@@ -1145,6 +1151,7 @@ Raiton：雷遁
 Raitōn：雷遁
 Hyoton：冰遁
 Futton：沸遁
+Bakuton：爆遁
 Shakuton：灼遁
 Jinton：尘遁
 Ranton：岚遁
@@ -1208,6 +1215,7 @@ Susanoo：须佐能乎
 Yachihoko：八千矛
 Byakugan：白眼
 Bakugan：白眼
+Juuken：柔拳 
 Juken：柔拳
 jyuken：柔拳
 jyuuken：柔拳
@@ -1247,6 +1255,7 @@ Ryuuka：龙火
 Goryuka：豪龙火
 Tenseigan：转生眼
 Ketsuryugan：血龙眼
+Shingan：心眼
 
 //其他忍术体术封印术等
 no jutsu：之术
@@ -1488,6 +1497,7 @@ seiza：正坐
 Yakinku：烤肉
 Sushi：寿司
 anban：红豆面包
+Senbei：煎饼
 dango：团子
 mugicha：麦茶
 shannaro：烦死了
