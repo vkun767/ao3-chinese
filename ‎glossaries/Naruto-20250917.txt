@@ -1,5 +1,5 @@
 维护者：weikun767@163.com
-版本号：1.2.14
+版本号：1.2.15
 更新时间：2026-02-01
 //本词条里包括了很多同义词条，原因是日语罗马音拼写有变体，以及洋太太们有时会出现拼写错误，于是会有一词多注或者错误词，比如Juken、jyuken、jyuuken都标注了柔拳，以提升翻译效果
 //有的可能有误，有正确翻译的请反馈我
@@ -236,6 +236,7 @@ Yakushi Nono=药师 野乃宇
 Yakushi Nonō=药师 野乃宇
 Yakushi Kabuto=药师 兜
 Kimimaro：君麻吕
+Kimimaru：君麻吕
 Jirobo：次郎坊
 Akadō Yoroi=赤铜 铠
 Akoda Yoroi=赤铜 铠
@@ -247,6 +248,7 @@ Zaku Abumi=萨克 镫
 Otonin Yoninshu：音忍四人众
 Kidomaru：鬼童丸
 Sakon：左近
+Sukon：左近
 Ukon：右近
 Tayuya：多由也
 Yūkimaru：幽鬼丸
@@ -403,6 +405,7 @@ Kandachi：神达
 //尾兽及人柱力
 Biju：尾兽
 Bijuu：尾兽
+Byuu：尾兽
 Shukaku：守鹤
 Shūkaku：守鹤
 Shuukaku：守鹤
@@ -732,6 +735,8 @@ Shiromari：白猬
 
 //错拼，容错用
 Diamyo：大名
+Kayuga：辉夜
+Utikata：泡沫
 Shinboi：忍者
 Huyga：日向
 Uchih：宇智波
@@ -782,6 +787,7 @@ Nartuo：鸣人
 Naruro：鸣人
 Nauto：鸣人
 Nsruto：鸣人
+Hanuro：春野
 Shikimaru：鹿丸
 Minoto：水门
 Kakahsi：卡卡西
@@ -911,6 +917,7 @@ Otogakure：音隐村
 Amegakure：雨隐村
 Takigakure：泷隐村
 Yugakure：汤隐村
+Yukigakure：雪隐村
 Dazna：波之国
 Oto：音忍
 Uchiha compound：宇智波族地
@@ -952,6 +959,7 @@ Hokage：火影
 Mizukage：水影
 Kazekage：风影
 Raikage：雷影
+Raikaga：雷影
 Tsuchikage：土影
 Otokage：音影
 Uzukage：涡影
@@ -1138,6 +1146,7 @@ Mokuton：木遁
 Mokutōn：木遁
 Moukuton：木遁
 Moukutōn：木遁
+Mukoton：木遁
 Enton：炎遁
 Entōn：炎遁
 Katon：火遁
@@ -1509,6 +1518,8 @@ Obon：盂兰盆节
 Urabon：盂兰盆节
 Itadakimasu：我开动了
 Konichiwa：你好
+“y'know”：你知道的
+
 //备用自选
 Ame雨忍
 Sage仙人
