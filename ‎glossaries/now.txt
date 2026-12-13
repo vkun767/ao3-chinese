@@ -1,5 +1,5 @@
 维护者：临时用
-版本号：1.0.23
+版本号：1.0.24
 更新时间：2025-10-26
  
 词条
@@ -302,6 +302,7 @@ Chine：千娜
 Chinoike：血池
 Chio：千绪
 Chiori：千织
+Chippi：奇比
 Chirinma：织间
 Chirioka：尘冈
 Chiroko：千吕子
@@ -1691,6 +1692,7 @@ Kosen：高泉
 Kosetsu：古雪
 Kōsetsu：古雪
 Koshima：小岛
+Koshina：小志奈
 Koshiro：小四郎
 Kosuke：高助
 Kota：康太
@@ -2190,6 +2192,7 @@ Nakaba：仲间
 Nakagawa：中川
 Nakahara：中原 
 Nakajima：中岛
+Nakamoto：中元
 Nakamura：中村
 Nakanao：中直
 Nakashima：中岛
@@ -2267,6 +2270,7 @@ Neiji：宁次
 Neishi：根石
 Neishin：内信
 Neko：猫
+Nekutai：猫队
 Nemuru：眠
 Nendosaki：念多崎
 Nene：宁宁
@@ -2285,6 +2289,7 @@ Nikkei：日界
 Nikkia：妮基亚
 Nikkō：日光
 Niko：日子
+Nikushimi：仁志美
 Nimori：仁森
 Ninigi：迩迩芸
 Niniji：迩迩芸
@@ -2418,6 +2423,7 @@ Orochi：大蛇
 Orochichi：大蛇蛇
 Orochimama：大蛇妈妈
 Orochitama：大蛇玉
+Oroka：大蛇
 Orotsu：大铁
 Oruna：织女
 Oryoji：织地
@@ -2900,6 +2906,7 @@ Shintaro：慎太郎
 Shinzo：慎藏
 Shinzou：慎藏
 Shio：盐
+Shiokawa：志绪川
 Shioken：栞园
 Shiomi：潮见
 Shionoya：盐谷
@@ -3507,6 +3514,7 @@ Ukata：宇方
 Ukemochi：保食
 Uki：宇希
 Ukie：浮木
+Ukitake：浮竹
 Uma：马
 Ume：梅花
 Umeda：梅田
@@ -3658,6 +3666,7 @@ Yashimura：八代村
 Yashino：八代野
 Yashiro：八代
 Yashogoro：八重楼
+Yashumaru：八修丸
 Yasu：亚苏
 Yasuhiko：康彦
 Yasuhiro：康弘
@@ -3797,6 +3806,7 @@ Yura：由良
 Yurata：由良太
 Yuri：由里
 Yuriko：百合子
+Yusa：由纱
 Yusami：由纱美
 Yusei：由星
 Yūsei：由星
