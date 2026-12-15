@@ -1,5 +1,5 @@
 维护者：临时用
-版本号：1.0.24
+版本号：1.0.25
 更新时间：2025-10-26
  
 词条
@@ -264,6 +264,7 @@ Busu：武州
 Buta：豚鼠
 Butako：豚子
 Butsama：佛间
+Buttercup：黄油杯
 Butterfly：蝴蝶
 ByakuNara：白奈良
 Byakuren：白莲
@@ -715,6 +716,7 @@ Hanazura：花仓
 Handa：半田
 Hane：羽
 Haneida：羽田
+Hange：韩吉
 Hanguri：半栗
 Hanjirou：半次郎
 Hanko：判子
@@ -876,6 +878,7 @@ Hirasishin：平新
 Hirata：平田
 Hirate：平手
 Hiro：广
+Hiroi：广井
 Hiroaki：广明
 Hirohito：裕仁
 Hiroki：广树
@@ -1001,6 +1004,7 @@ Ibuki：伊吹
 Iburi：伊布里
 Ibuse：井伏
 Ibushi：伊武志
+Ichaaa：亲热天堂
 Ichi：一
 Ichigo：一护
 Ichiharu：市春
@@ -1584,6 +1588,7 @@ Kira：基拉
 Kiraku：木乐
 Kirigamine：雾峰
 Kirihara：桐原
+Kirihito：雾人
 Kirika：桐花
 Kiriko：桐子
 Kirin：麒麟
@@ -1637,7 +1642,7 @@ Kofi：科菲
 Kofude：小笔
 Kofuku：弘福
 Kōga：甲贺
-Kogane：小金
+Kogane：黄金
 Koganei：小金井
 Kogarashi：寒风
 Kogetsu：小月
@@ -1775,6 +1780,7 @@ Kurokawa：黑川
 Kuroki：黑木
 Kuroma：黑间
 Kurome：黑女
+Kuroo：黑郎
 Kurosawa：黑泽
 Kuroshi:黑志
 Kuroten：黑天
@@ -1833,6 +1839,7 @@ Mabo：真保
 Maboroshi：幻
 Machiko：真知子
 Madada：马驮
+Madala：斑
 Maddie：玛蒂
 Madeline：玛德琳
 Madoma：圆
@@ -1966,7 +1973,7 @@ Mica：米卡
 Micchan：美酱
 Michi：美智
 Michiko：美智子
-Michio：美智雄
+Michio：道野
 Michiya：美知也
 Michiyo：美智代
 Mido：三户
@@ -2466,6 +2473,7 @@ Oyone：小夜
 Oza：王座
 Ozawa ：大泽
 Ozora：大空
+Pancake：煎饼
 Panda：熊猫
 Pinkie：小粉崽
 Pokki：星姬
@@ -3274,6 +3282,7 @@ Tatsuyama：辰山
 Taura：田浦
 Tawagata：田羽方
 Tazuna：手纲
+Teacup：茶杯
 Tecuhi：铁日
 Teijo：丁女
 Teika：贞家
@@ -3501,6 +3510,7 @@ Tsuyu：梅雨
 Tsuzumi：鼓美
 Turo：图罗
 Tzu：兹
+Ucheeha：宇智波
 Uchi：内
 Uchikawa：内川
 Uchoha：内穗羽
@@ -3579,6 +3589,7 @@ Wakashi：渡中
 Wakashū：若众
 Wakiko：若子
 Wakima：胁
+Wakimizu：涌水
 Wakizaka：胁坂
 Wako：和光
 Wakusei：惑星
