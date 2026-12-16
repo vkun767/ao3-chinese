@@ -1,5 +1,5 @@
 维护者：weikun767@163.com
-版本号：1.2.15
+版本号：1.2.16
 更新时间：2026-02-01
 //本词条里包括了很多同义词条，原因是日语罗马音拼写有变体，以及洋太太们有时会出现拼写错误，于是会有一词多注或者错误词，比如Juken、jyuken、jyuuken都标注了柔拳，以提升翻译效果
 //有的可能有误，有正确翻译的请反馈我
@@ -193,9 +193,6 @@ Aburame Torune=油女 取根
 Aburame Tashima‌=油女 龙马
 Yamanaka Fū：山中风
 Jiraiya：自来也
-Jirayai：自来也
-Jiraya：自来也
-Jiriaya：自来也
 Tsunade：纲手
 Tsuande：纲手
 Shizune：静音
@@ -770,7 +767,13 @@ Hiakaku：火核
 Kagamir：镜
 Kagama：镜
 Hoakge：火影
+Hizruzen：日斩
+Hiruzern：日斩
+Jirayia：自来也
 Jiriya：自来也
+Jirayai：自来也
+Jiraya：自来也
+Jiriaya：自来也
 Saratobi：猿飞
 Tusnade：纲手
 Sakrua：樱
@@ -841,7 +844,6 @@ Batsuma：佛间
 Kawaram：瓦间
 Hyugga：日向
 Hyuug：日向
-Hizruzen：日斩
 Inzuka：犬冢
 Inukuza：犬冢
 Inumuzuk：犬冢
@@ -940,6 +942,7 @@ tokujō：特上
 tokujo：特上
 tokujou：特上
 chuunin：中忍
+Chunnin：中忍
 Chounin：中忍
 Chūnin：中忍
 Chunin：中忍
@@ -1519,7 +1522,6 @@ Urabon：盂兰盆节
 Itadakimasu：我开动了
 Konichiwa：你好
 “y'know”：你知道的
-
 //备用自选
 Ame雨忍
 Sage仙人
