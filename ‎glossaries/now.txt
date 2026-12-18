@@ -1,5 +1,5 @@
 维护者：临时用
-版本号：1.0.27
+版本号：1.0.28
 更新时间：2025-10-26
  
 词条
@@ -60,6 +60,7 @@ Akemi：阿美
 Akena：明奈
 Akeru：亚纪琉
 Aki：昭
+Akiba：秋叶
 Akido：秋户
 Akihide：昭秀
 Akihiko：昭彦
@@ -136,6 +137,7 @@ Aone：青根
 Aoru：青瑠
 Aoshi：青史
 Aoto：青人
+Aoyagi：青柳
 Aoyama：青山
 Ape：猿
 Arabi：荒日
@@ -196,6 +198,7 @@ Atsuho：敦穗
 Atsuko：敦子
 Atsumi：厚美
 Atsumu：敦
+Atsuo：敦夫
 Atsushi：敦志
 Atsutsi：敦志
 Atsutsune：敦常
@@ -268,6 +271,7 @@ Boshi：坊主
 Botan：牡丹
 Bou：房
 Brynnie：布琳妮
+Bubblegum：泡泡糖
 Bukimi：异诡
 Bukuri：武来
 Bull：布鲁
@@ -431,6 +435,7 @@ Dene：德内
 Denjiro：传次郎
 Denka：电火
 denka：殿下
+Denko：田子
 Denshin：电信
 Deshal：德沙尔
 Diablo：迪亚波罗
@@ -681,6 +686,7 @@ Gumo：云
 Guren：红莲
 Gurren：红莲
 Gutsy：格斯
+Guukan：风玄
 Gyo：行
 Gyokukei：玉京
 Gyosan：仰山
@@ -705,11 +711,13 @@ Hadō：八道
 Hae：海
 Hagemaru：羽月丸
 Hageru：羽月
+Hagewashi：秃鹫
 Hagino：萩野
 Haginosuke：荻之介
 Hagomoro：羽织
 Haguro：羽黑
 Haia：灰
+Haiena：鬣狗
 Haimaru：灰丸
 Hainako：榛名子
 Hairu：羽入
@@ -923,6 +931,7 @@ Hiran：平
 Hirasishin：平新
 Hirata：平田
 Hirate：平手
+Hirayuki：平雪
 Hiro：广
 Hiroaki：广明
 Hirohito：裕仁
@@ -1082,6 +1091,7 @@ Ietaka：家高
 Ieyasu：家康
 Igaku：伊角
 Igarashi：五十岚
+Iguru：伊栗
 Iizuna：饭津
 Ijima：饭岛
 Ikamame：伊贺麻
@@ -1191,6 +1201,7 @@ Ishikoridome：石居
 Ishima：石间
 Ishimura：石村
 Ishino：石野
+Ishiro：石郎
 Ishitani：石谷
 Ishohi：伊日
 Isomi：矶美
@@ -1220,6 +1231,7 @@ Itsuki：树
 Itsuko：伊津子
 Itsumi：伊美
 Itsuo：逸雄
+Ituzo：伊津藏
 Iuka：伊尤卡
 Iwabuchi：岩渊
 Iwahashi：岩桥
@@ -1457,6 +1469,7 @@ Karen：凯伦
 Kari：狩
 Karifuri：空振
 Kariho：狩穗
+Karou：花郎
 Kars：卡尔斯
 Karuo：狩雄
 Kasahara：笠原
@@ -1573,6 +1586,7 @@ Kenichi：贤一
 Kenichi：健一
 Kenji：健二
 Kenjiro：健次郎
+Kenshi：健司
 Kenshin：健信
 Kensuke：健介
 Kensyu：剑秀
@@ -1720,6 +1734,7 @@ Kogarashi：寒风
 Kogetsu：小月
 Kohaku：琥珀
 Kohana：小花
+Kohari：古张
 Koichi：浩一
 Koide：小出
 Koigakubo：恋之洼
@@ -1727,6 +1742,7 @@ Koishi：小石
 Koizumi：小泉
 Koji：浩二
 Kojika：治贺
+Kojima：小岛
 Kōjin：荒神
 Kojiro：浩次郎
 Kojou：古城
@@ -1747,6 +1763,7 @@ Komachi：小町
 Komaki：小牧
 Komako：驹子
 Komatsuna：小松菜
+Kombu：昆布
 Komei：寇明
 Komizu：小水
 Komoko：小茂子
@@ -1797,12 +1814,14 @@ Kousa：久砂
 Kousei：康成
 Koushi：弘士
 Kousuke：高助
+Koutetsu：钢铁
 Kouyou：红叶
 Kowa：高亚
 Kowaru：怖
 Kōya：光也
 Koyanagi：小柳
 Koyo：红叶
+Koyote：郊狼
 Kozue：梢
 Kozume：小津芽
 Kozumi：小泉
@@ -1852,6 +1871,7 @@ Kuroda：黑田
 Kurogane：黑铁
 Kuroha：黑羽
 Kurohime：黑姬
+Kurohyou：黑豹
 Kurokami：黑发
 Kurokawa：黑川
 Kuroki：黑木
@@ -1884,6 +1904,7 @@ Kuzon：九藏
 Kuzu：葛
 Kuzuno：葛野
 Kyaaa：呀啊
+Kyassuru：城堡
 Kyo：京
 Kyō：京
 Kyofu：京风
@@ -1905,6 +1926,7 @@ Kyū：九
 Kyūsei：九星
 Kyuu：九
 Kyuwa：久和
+Kyuya：久也
 Leia：雷亚
 Leopard：豹
 Lina：莉娜
@@ -1938,6 +1960,7 @@ Mahori：真堀
 Mai：迈
 Maiko：舞子
 Maikochan：舞子酱
+Maikurogame：麦库罗
 Maiya：真弥
 Maji：真司
 Majime：真实
@@ -2124,6 +2147,7 @@ Mirako：美良子
 Miray：美玲
 Miriam：美利暗
 Miriko：美里子
+Miroko：美禄子
 Misa：美沙
 Misaki：美佐
 Misaki：美咲
@@ -2269,6 +2293,7 @@ Naeki：奈木
 Naeto：奈人
 Nagahide：长秀
 Nagaki：永木
+Nagami：长南
 Nagamine：长峰
 Naganori：长则
 Naganuma：长沼
@@ -2361,6 +2386,7 @@ Nawa：绳
 Nawahiro：绳广
 Nawanuke：绳脱
 Nawara：绳原
+Naya：奈夜
 Nazoko：奈佐子
 Necchin：宁酱
 Negi：葱
@@ -2392,6 +2418,7 @@ Nikkō：日光
 Niko：日子
 Nikushimi：仁志美
 Nimori：仁森
+Ningame：忍龟
 Ninigi：迩迩芸
 Niniji：迩迩芸
 Niomi：仁野美
@@ -2469,6 +2496,7 @@ Ocha：茶茶
 Ochi：越智
 Octopops：章鱼
 Oda：织田
+Odachi：尾立
 Odagiri：小田切
 Odawara：小田原
 Odori：舞
@@ -2561,6 +2589,7 @@ Otta：乙田
 Ottā：乙田
 Otter：水獭
 Ottota：乙太
+Otufuku：乙福
 Ouchi：大内
 Oujo：王子
 Ouju：王树
@@ -2659,6 +2688,7 @@ Riku：陆
 Rikudo：六道
 Rikudou：六道
 Rikumaru：陆丸
+Rikuto：陆斗
 Rimari：日真理
 Rimon：理门
 Rina：理夏
@@ -2734,6 +2764,7 @@ Ryota：凉太
 Ryou：凉
 Ryouga：凉牙
 Ryougen：两玄
+Ryouichi：亮一
 Ryouji：凉二
 Ryouta：凉太
 Ryoutarou：龙太郎
@@ -2805,6 +2836,7 @@ Sakae：佐江
 Sakaguchi：坂口
 Sakamae：坂前
 Sakana：鱼
+Sakarin：樱凛
 Sakasu：坂须
 Saki：咲
 Sakiko：咲子
@@ -2846,6 +2878,7 @@ Sano：佐野
 Sanshū：三秋
 Sanshuu:三秋
 Sanuki：佐贯
+Sanyu：山优
 Saori：沙织
 Sarana：纱良
 Saritobi：猿飞
@@ -2893,6 +2926,7 @@ Scoprion：蝎子
 Scorpion：蝎子
 Scorption：蝎子
 Sebamaru：濑羽丸
+Sebastian：塞巴斯蒂安
 Sei：真
 Seibu：西部
 Seigo：诚吾
@@ -2942,6 +2976,7 @@ Shakunetsu：灼热
 Shakuzen：尺善
 Shakuzure：尺擦
 Shamon：沙蒙
+Sharkling：鲨鱼仔
 Shedo：濑户
 Shepard：首领
 Shi：椎
@@ -3139,6 +3174,7 @@ Shuugoumachi：集合町
 Shuuhei：修兵
 Shuuske：修介
 Sigma：西格玛
+Sira：西拉
 Sita：悉多
 Soari：沙织
 Sōbei：宗兵卫
@@ -3866,6 +3902,7 @@ Yoichi：洋一
 Yokichi：与吉
 Yōko：洋子
 Yokohari：横张
+Yokoyama：横山野
 Yona：夜纳
 Yonabaru：夜那原
 Yonaga：夜长
@@ -3895,6 +3932,7 @@ Yoshiko：芳子
 Yoshima：吉间
 Yoshimaru：吉丸
 Yoshinori：吉德
+Yoshio：义雄
 Yoshiro：义郎
 Yoshirou：义郎
 Yoshitaka：义高
@@ -4021,6 +4059,7 @@ Zōden：象殿
 Zosui：佐瑞
 Zou:象
 Zugara：祖罗
+Zuko：祖寇
 Zume：摘要
 Zumo：相扑
 Zuna：奈
@@ -4029,6 +4068,13 @@ Zuzu：珠
 
 通用词条
 //不限制大小写
+Butai：部队
+Oinin：追忍
+Yakuza：极道
+Baijiu：白酒
+Sutaaraito：星光
+Monopory：大富翁
+Rinkaichu：鳞坏虫
 Higan：日岸
 Matriarch：女族长
 Ablexia：安贝西亚
