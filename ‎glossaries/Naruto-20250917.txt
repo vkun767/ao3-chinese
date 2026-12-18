@@ -1,5 +1,5 @@
 维护者：weikun767@163.com
-版本号：1.2.16
+版本号：1.2.18
 更新时间：2026-02-01
 //本词条里包括了很多同义词条，原因是日语罗马音拼写有变体，以及洋太太们有时会出现拼写错误，于是会有一词多注或者错误词，比如Juken、jyuken、jyuuken都标注了柔拳，以提升翻译效果
 //有的可能有误，有正确翻译的请反馈我
@@ -400,32 +400,23 @@ Kagari：篝
 Kandachi：神达
 
 //尾兽及人柱力
-Biju：尾兽
-Bijuu：尾兽
-Byuu：尾兽
 Shukaku：守鹤
 Shūkaku：守鹤
 Shuukaku：守鹤
-Ichibi：一尾
 Bunbuku：分福
 Bunpuku：分福
 Matatabi：又旅
-Nibi：二尾
 Nii Yugito=二位 由木人
 Isobu：矶抚
-Sanbi：三尾
 Son Goku：孙悟空
-Yonbi：四尾
 Roshi：老紫
 Rōshi：老紫
 Roushi：老紫
 Kouko：穆王
 Kokuo：穆王
 Kokuō：穆王
-Gobi：五尾
 Han：汉
 Saiken：犀犬
-Rokubi：六尾
 Utakata：泡沫
 Harusame ：春雨
 Hotaru：萤
@@ -434,13 +425,11 @@ Shiranami：白浪
 Chomei：重明
 Chōmei：重明
 Choumei：重明
-Nanabi：七尾
 Fuu：芙
 Fu：芙
 Fū：芙
 Gyuki：牛鬼
 Gyūki：牛鬼
-Hachibi：八尾
 Killer Bee：奇拉比
 Killer B：奇拉比
 Kurama：九喇嘛
@@ -448,14 +437,6 @@ Kyuubi no Youko：九尾妖狐
 Kyuubi no Kitsune：九尾妖狐
 Kyuubi Yoko=九尾 妖狐
 Kyubi Yoko=九尾 妖狐
-kyuubi：九尾
-kyubi：九尾
-Kyubei：九尾
-Kyūbi：九尾
-Kyūbei：九尾
-Jubi：十尾
-Jūbi：十尾
-Juubi：十尾
 Gedou Mazo=外道 魔像
 Gedō Mazō=外道 魔像
 Gedo Mazō=外道 魔像
@@ -490,8 +471,6 @@ Ise Udon=伊势 乌冬
 Kakei Sumire=笕 堇
 Yurui：尤鲁伊
 Daikokuten：大黑天
-
-
 
 //上古时代、大筒木
 Ashura：阿修罗
@@ -736,6 +715,7 @@ Kayuga：辉夜
 Utikata：泡沫
 Shinboi：忍者
 Huyga：日向
+Sharringan：写轮眼
 Uchih：宇智波
 Uhciha：宇智波
 Uchicha：宇智波
@@ -797,6 +777,7 @@ Kakahsi：卡卡西
 Kakash：卡卡西
 Kakshi：卡卡西
 Gamma：玄间
+Gennma：玄间
 Radiou：雷同
 Chouij：丁次
 Yamanak：山中
@@ -816,9 +797,6 @@ Tobirama：扉间
 Tobiarama：扉间
 Tobirmaa：扉间
 Toibirama：扉间
-White Demon=白色 恶魔
-White Devil=白色 恶魔
-White Ghost=白色 幽灵
 Hiraijin：飞雷神
 Konaha：木叶
 Hogake：火影
@@ -874,6 +852,7 @@ Iruak：伊鲁卡
 Iruk：伊鲁卡
 Iruko：伊鲁卡
 Shikamau：鹿丸
+Mitarishi：御手洗
 Shikmaru：鹿丸
 
 通用词条
@@ -1009,8 +988,25 @@ Keimusho：警卫队
 Jinchuriki：人柱力
 Jinchuuriki：人柱力
 jinchūriki：人柱力
+Ichibi：一尾
+Nibi：二尾
+Sanbi：三尾
+Yonbi：四尾
+Gobi：五尾
+Rokubi：六尾
+Nanabi：七尾
+Hachibi：八尾
+kyuubi：九尾
+kyubi：九尾
+Kyubei：九尾
+Kyūbi：九尾
+Kyūbei：九尾
+Jubi：十尾
+Jūbi：十尾
+Juubi：十尾
 Biju：尾兽
 Bijuu：尾兽
+Byuu：尾兽
 Bijū：尾兽
 Jashin：邪神
 sensor：感知忍者
@@ -1099,6 +1095,9 @@ bakashi：笨卡卡
 ahobito：白痴土
 usuratonkachi：超级大笨蛋
 Habanero：火红辣椒
+White Demon=白色 恶魔
+White Devil=白色 恶魔
+White Ghost：白色幽灵
 Nindo：忍道
 
 //武器物品
@@ -1180,6 +1179,7 @@ iryō-ninjutsu：医疗忍术
 iryō ninjutsu=医疗忍术
 Iryo ninjutsu=医疗 忍术
 Iryojutsu：医疗忍术
+Iryou：医疗
 Senjutsu：仙术
 sage art：仙术
 Ninjutsu：忍术
