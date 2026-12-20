@@ -1,5 +1,5 @@
 维护者：临时用
-版本号：1.0.28
+版本号：1.0.29
 更新时间：2025-10-26
  
 词条
@@ -1681,8 +1681,7 @@ Kisa：木佐
 Kisaita：喜佐田
 Kise：黄濑
 Kishi：岸
-Kishimi：木志美
-Kishimoto：岸本
+Kishimi：岸美
 Kishou：纪正
 Kiso：​木曾
 Kisshōten：吉祥天
@@ -2017,14 +2016,12 @@ Masanobu：正信
 Masanori：正则
 Masao：正夫
 Masaru：胜人
-Masashi：齐史
 Masashika：正鹿
 Masashiro：正宏
 Masato：正人
 Masaya：雅也
 masayo：雅代
 Masayoshi：正义
-Massashi：齐史
 Masuma：真澄
 Masumi：真理
 Masuyo：真代
