@@ -1329,8 +1329,9 @@ Kakuan nyūten suishu：廓庵入廛垂手
 “Foo Dog Heads Techniquethe”：狛犬头之术
 Mokusa Ban：默杀缚
 Koshijin no Jutsu：虎视眈弹
+Edo Reanimation：秽土转生
 Edo Tensei=秽土 转生
-Edo Tensai：秽土转生
+Edo Tensai=秽土 转生
 Fushi Tensei：不尸转生
 Shiki Fujin：尸鬼封印
 Genryu Kyu Fujin：幻龙九封尽
