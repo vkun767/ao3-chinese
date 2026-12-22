@@ -472,6 +472,10 @@ Ise Udon=伊势 乌冬
 Kakei Sumire=笕 堇
 Yurui：尤鲁伊
 Daikokuten：大黑天
+Kōdo：考德
+Kodo：考德
+Koudo：考德
+Kobu：小部
 
 //上古时代、大筒木
 Ashura：阿修罗
