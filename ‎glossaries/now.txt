@@ -1,5 +1,5 @@
 维护者：临时用
-版本号：1.0.29
+版本号：1.0.30
 更新时间：2025-10-26
  
 词条
@@ -103,7 +103,7 @@ Amakura：天仓
 Amane：天音
 Amano：天野
 Amanotoge：天之棘
-Amanozako：天逆每
+Amanozako：天逆鉾
 Amari：天利
 Amatarasu：天照
 Amatsu：高天原
@@ -1731,6 +1731,7 @@ Kogane：黄金
 Koganei：小金井
 Kogarashi：寒风
 Kogetsu：小月
+Koguma：小熊
 Kohaku：琥珀
 Kohana：小花
 Kohari：古张
@@ -4198,7 +4199,7 @@ Heika：陛下
 hiko：公子
 littermate：同窝兄弟
 Bishounen：美少年
-
+chakram：轮刃
 禁翻词条
 // 此区域区分大小写，用于保持原文
 Mada
