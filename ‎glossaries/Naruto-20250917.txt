@@ -458,6 +458,14 @@ Lee Metal=李 梅塔尔
 Nara Shikadai=奈良 鹿代
 Jigen：慈弦
 Sanzu Amado=三途 阿玛多
+Kashin Koji=果心 居士
+Deepa：迪帕
+Victor：维克多
+Boro：博罗
+Garo：我娄
+Garō：我娄
+Bagu：八古
+Ōga：敖牙
 Delta：迪鲁达
 Deruta：迪鲁达
 Ada：艾达
@@ -476,6 +484,7 @@ Kōdo：考德
 Kodo：考德
 Koudo：考德
 Kobu：小部
+Kara：壳
 
 //上古时代、大筒木
 Ashura：阿修罗
