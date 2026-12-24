@@ -1,5 +1,5 @@
 维护者：临时用
-版本号：1.0.30
+版本号：1.0.31
 更新时间：2025-10-26
  
 词条
@@ -3180,8 +3180,8 @@ Soga：苏我
 Sōgen：宗玄
 Sohara：曾原
 Soichi：宗一
-Soichiro：总一郎
-Sōichirō：总一郎
+Soichiro：宗一郎
+Sōichirō：宗一郎
 Soji：宗次
 Sōka：宗花
 Soma：宗马
