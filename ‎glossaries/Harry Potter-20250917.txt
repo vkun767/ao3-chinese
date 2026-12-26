@@ -453,6 +453,7 @@ Gringott：古灵戈特
 Ragnok：拉格诺
 Griphook：拉环
 Hilda：希尔达
+Inga：英加
 Ragnuk the First：莱格纳克一世
 “Ragnok the Pigeon-Toed”：内八字的拉格诺
 Sanguini：血尼
@@ -576,7 +577,7 @@ Mosag：莫萨格
 Scabbers：斑斑
 Buckbeak：巴克比克
 Fawkes：福克斯
-Trevor：莱福
+Trevor：特雷弗
 Nagini：纳吉尼
 Crookshanks：克鲁克山
 “Mrs. Norris”：洛丽丝夫人
