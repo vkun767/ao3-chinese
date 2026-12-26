@@ -4199,7 +4199,8 @@ hiko：公子
 littermate：同窝兄弟
 Bishounen：美少年
 chakram：轮刃
-Wicked Dance of the Whistling Needletail：针尾蜂鸣的邪恶之舞
+Wicked Dance of the Whistling Needletail：针尾蜂鸣之雨燕邪舞
+
 禁翻词条
 // 此区域区分大小写，用于保持原文
 Mada
