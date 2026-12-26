@@ -868,6 +868,7 @@ Iruko：伊鲁卡
 Shikamau：鹿丸
 Mitarishi：御手洗
 Shikmaru：鹿丸
+Forehead：宽额头
 
 通用词条
 //不限制大小写
@@ -1208,6 +1209,7 @@ Jujutsu：咒术
 fūinjutsu：封印术
 Fuinjutsu：封印术
 Fuuinjutsu：封印术
+Hijutsu: 秘术
 kenjutsu：剑术
 doujutsu：瞳术
 dojutsu：瞳术
@@ -1313,6 +1315,7 @@ Sakuranohanabira：樱花吹雪
 Hanafubuki：花吹雪
 Sōzō Saisei=创造 再生
 Sozo Saisei=创造 再生
+“Byakugō no In”：百豪之印
 Byakugo：百豪
 Byakugō：百豪
 Byakugou：百豪
@@ -1325,6 +1328,7 @@ Kikaichū：寄坏虫
 Kidaichū：寄坏虫
 Kidaichu：寄坏虫
 Kidaichuu：寄坏虫
+Mushidama：虫玉
 Kikai：寄坏
 kochū：蛊虫
 kochu：蛊虫
