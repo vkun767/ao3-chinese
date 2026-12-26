@@ -17,6 +17,9 @@ Dudley Dursley=达力 德思礼
 Albus Dumbledore=阿不思 邓布利多
 Lord Voldemort：伏地魔
 Tom Riddle=汤姆 里德尔
+Euphemia Rowle=尤菲西娅 罗尔
+Delphini Riddle=戴尔菲 里德尔
+Augurey：卜鸟
 Severus Snape=西弗勒斯 斯内普
 Minerva McGonagall=米勒娃 麦格
 Rubeus Hagrid=鲁伯 海格
@@ -84,6 +87,10 @@ Fred Weasley=弗雷德 韦斯莱
 Jimmy Peakes=吉米 珀克斯
 Jack Sloper=杰克 斯帕劳
 Ginny Weasley=金妮 韦斯莱
+Albus Potter=阿不思 波特
+“Rose Granger-Weasley”：罗丝·格兰杰·韦斯莱
+“Granger-Weasley”：格兰杰·韦斯莱
+Lily Luna Potter：莉莉·卢娜·波特
 Katie Bell=凯蒂 贝尔
 Cormac McLaggen=考迈克 麦克拉根
 Colin Creevey=科林 克里维
@@ -91,7 +98,7 @@ Lavender Brown=拉文德 布朗
 Lee Jordan=李 乔丹
 Ritchie Coote=里切 古特
 Romilda Vane=罗米达 万尼
-Rose “Granger-Weasley”=罗丝 “格兰杰-韦斯莱”
+Rose Weasley=罗丝 韦斯莱
 Natalie McDonald=纳塔丽 麦克唐纳
 Parvati Patil=帕瓦蒂 佩蒂尔
 Percy Weasley=珀西 韦斯莱
@@ -99,7 +106,7 @@ George Weasley=乔治 韦斯莱
 Vicky Frobisher=维基 弗罗比舍
 Seamus Finnigan=西莫 斐尼甘
 Hugo：雨果
-James=詹姆
+James：詹姆
 Astoria Malfoy=阿斯托利亚 马尔福
 Polly Chapman=波利 查普曼
 Blaise Zabini=布雷斯 扎比尼
@@ -113,7 +120,9 @@ Cassius Warrington=卡休斯 沃林顿
 Marcus Flint=马库斯 弗林特
 Millicent Bulstrode=米里森 伯斯德
 Pansy Parkinson=潘西 帕金森
-Scorpius Hyperion Malfoy=斯科皮 许珀里翁 马尔福
+Scorpius Hyperion Malfoy：斯科皮 许珀里翁 马尔福
+Scorpius Malfoy=斯科皮 马尔福
+Hyperion：许珀里翁
 Vincent Crabbe=文森特 克拉布
 Theodore Nott=西奥多 诺特
 “S. Fawcett”：S.福西特
