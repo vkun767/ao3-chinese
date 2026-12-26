@@ -4076,7 +4076,7 @@ Higan：日岸
 Matriarch：女族长
 Ablexia：安贝西亚
 Katsudon：猪排饭
-Karuma no Kagami：来魔之镜
+Karuma no Kagami：业魔之镜
 Karuma no：来魔之
 “Kagi no ban”：钥之守护
 “Ōhirume no Muchi no Kami ”：大日孁神
@@ -4199,6 +4199,7 @@ hiko：公子
 littermate：同窝兄弟
 Bishounen：美少年
 chakram：轮刃
+Wicked Dance of the Whistling Needletail：针尾蜂鸣的邪恶之舞
 禁翻词条
 // 此区域区分大小写，用于保持原文
 Mada
