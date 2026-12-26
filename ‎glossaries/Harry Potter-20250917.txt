@@ -1,5 +1,5 @@
 维护者：weikun767@163.com
-版本号：1.0.8
+版本号：1.0.9
 更新时间：2025-10-07
 
 词条
@@ -1529,7 +1529,7 @@ Ten pin Bowling：十柱滚木球戏
 Blood Ball：嗜血舞会
 Hobgoblins：淘气妖精
 Head Polo：头顶球
-Wizard's Chess：巫师棋
+“Wizard's Chess”：巫师棋
 "All-England Wizarding Duelling Competition"：全英巫师决斗大赛
 All England Wizarding Duelling Competition：全英巫师决斗大赛
 Triwizard Tournament：三强争霸赛
